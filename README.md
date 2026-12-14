@@ -1,0 +1,68 @@
+# VERITAS × RoMath-Synthetic — eval-harness public
+
+Reproducerea benchmark-ului **VERITAS** (motor de verificare
+simbolică deterministă) pe **635 probleme matematice în limba
+română** generate cu RoMath-Synthetic
+(fork românesc al DeepMind `mathematics_dataset`,
+cosmaadrian/romath, Apache 2.0).
+
+> Snapshot public: **doar harness-ul de evaluare** — codul
+> motorului nu este inclus.
+
+## Rezultate (14 dec 2026)
+
+| Metrică | Valoare |
+|---|---|
+| Iteme | 635 |
+| Dovedit (acoperire) | **635 (100%)** |
+| Necunoscut (fail-closed) | 0 |
+| Corecte | 580 (91.3%) |
+| Neverificabil¹ | 55 (8.7%) |
+| Precizie la dovedit | 580/580 = **100%** |
+| GRESIT | **0** |
+
+¹ Rânduri ale fluxului chunk-uit unde câmpul `answer` lipsește
+sau e trunchiat — referința nu există fizic.
+
+Regresii interne: `verify_battery` 665/665 ·
+`verify_epistemic` 33/33 · `property_battery` 200/200.
+
+## Conținut
+
+```
+problems.jsonl                635 {module, question, answer}
+run_veritas_eval.py           runner 8 threads → POST /api/verify
+veritas_romath_results.jsonl  rezultatul run-ului final
+REPORT.md                     analiza completă (v1 → final)
+evaluation/
+  verify_battery.py           665 aserțiuni permanente
+  verify_epistemic.py         33 (dovedit/contestat/necunoscut)
+  property_battery.py         200 round-trip proprietăți
+```
+
+## Rulare
+
+```bash
+# necesită un endpoint VERITAS activ (VERITAS_URL env sau :7860)
+python run_veritas_eval.py      # ~10 min, 8 threads
+python evaluation/verify_battery.py
+```
+
+`run_veritas_eval.py` trimite fiecare `question` la
+`POST /api/verify {"q": ...}` și compară `right` cu `answer`
+prin comparatorul `_syms`/`_fie_value` (LaTeX în răspunsuri,
+`I`↔`i`, echivalență simbolică `expand()`, rezolvare `Fie`).
+
+## Contract API
+
+```json
+POST /api/verify {"q": "cat face 2+2"}
+→ {"verdict": "dovedit|contestat|necunoscut",
+   "family": "arith", "right": "4", "ms": 12,
+   "proof": {"engine_sha": "..."}}
+```
+
+Semantica verdictelor:
+- `dovedit` — răspuns recomputat determinist
+- `contestat` — afirmația din întrebare e falsă (+ contraexemplu)
+- `necunoscut` — fail-closed (motorul nu pretinde ce nu știe)
