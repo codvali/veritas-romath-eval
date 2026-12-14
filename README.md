@@ -68,3 +68,9 @@ Semantica verdictelor:
 - `dovedit` — răspuns recomputat determinist
 - `contestat` — afirmația din întrebare e falsă (+ contraexemplu)
 - `necunoscut` — fail-closed (motorul nu pretinde ce nu știe)
+
+## Licență
+
+CC-BY-NC-4.0 — liber pentru uz academic/personal cu atribuire,
+**interzis comercial**. © 2026 Condei Valentin — AEGIS-Omni-Micro.
+
