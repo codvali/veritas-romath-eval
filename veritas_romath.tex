@@ -1,9 +1,9 @@
-% VERITAS × RoMath-Synthetic — draft MathNLP/arXiv
-% Compilează: pdflatex veritas_romath.tex (niciun pachet exotic)
+% VERITAS x RoMath-Synthetic — MathNLP/arXiv draft (English)
+% Compile: pdflatex veritas_romath.tex (no exotic packages)
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[romanian,english]{babel}
+\usepackage[english]{babel}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs}
 \usepackage{geometry}
@@ -12,225 +12,232 @@
 \lstset{basicstyle=\ttfamily\small, breaklines=true}
 \usepackage{hyperref}
 
-\title{VERITAS: Verificare simbolic\u{a} determinist\u{a} a problemelor
-matematice \^{i}n limba rom\^{a}n\u{a}}
+\title{VERITAS: Deterministic Symbolic Verification of
+Mathematical Problems in Romanian}
 \author{Condei Valentin \\ \texttt{AEGIS-Omni-Micro}}
-\date{Decembrie 2026}
+\date{December 2026}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Motorul VERITAS rezolv\u{a} \c{s}i \emph{verific\u{a} epistemic}
-probleme matematice formulate \^{i}n limbaj natural rom\^{a}nesc,
-f\u{a}r\u{a} a genera r\u{a}spunsuri probabiliste: fiecare
-\^{i}ntrebare este normalizat\u{a} (diacritice, LaTeX, enun\c{t}uri
-multi-clauz\u{a} \texttt{Fie ...}), dispansat\u{a} pe legi
-deterministe (peste 408 familii) sau pe ramuri simbolice SymPy,
-\c{s}i produce un verdict \texttt{dovedit}/\texttt{contestat}/
-\texttt{necunoscut} cu r\u{a}spuns recomputat. Pe un benchmark de
-635 probleme RoMath-Synthetic, VERITAS atinge \textbf{100\%
-acoperire} (verdict $\neq$ necunoscut), \textbf{91.3\% acurate\c{t}e
-total\u{a}} (580/635 corecte; restul neverificabile din cauza
-referin\c{t}elor trunchiate \^{i}n corpus) \c{s}i \textbf{100\%
-precizie} pe subsetul dovedit --- f\u{a}r\u{a} niciun apel LLM
-\^{i}n lan\c{t}ul critic.
+The VERITAS engine solves and \emph{epistemically verifies}
+mathematical problems expressed in natural Romanian, without
+generating probabilistic answers: each question is normalized
+(diacritics, LaTeX, multi-clause \texttt{Fie ...} statements),
+dispatched to deterministic laws (over 408 families) or to
+SymPy symbolic branches, and produces a
+\texttt{dovedit}/\texttt{contestat}/\texttt{necunoscut}
+(proved/refuted/unknown) verdict with a recomputed answer.
+On a benchmark of 635 RoMath-Synthetic problems, VERITAS
+achieves \textbf{100\% coverage} (verdict $\neq$ unknown),
+\textbf{91.3\% total accuracy} (580/635 correct; the remainder
+unverifiable due to truncated references in the corpus) and
+\textbf{100\% precision} on the proved subset --- with no LLM
+call in the critical path.
 \end{abstract}
 
-\section{Introducere}
+\section{Introduction}
 
-Paradigma dominant\u{a} \^{i}n ra\c{t}ionamentul matematic
-automat este generarea: un LLM produce un lan\c{t} de g\^{a}ndire
-\c{s}i un r\u{a}spuns, apoi un evaluator (tot neural sau prin
-potrivire de \c{s}iruri) decide dac\u{a} e corect. VERITAS adopt\u{a}
-paradigma opus\u{a}: r\u{a}spunsul nu este generat, ci
-\emph{demonstrat} --- fiecare verdict vine cu un obiect
-\texttt{proof} con\c{t}in\^{a}nd \texttt{engine\_sha},
-\texttt{family} \c{s}i valoarea recomputat\u{a} determinist.
+The dominant paradigm in automated mathematical reasoning is
+generation: an LLM produces a chain of thought and an answer,
+then an evaluator (also neural, or string-matching) decides
+whether it is correct. VERITAS adopts the opposite paradigm:
+the answer is not generated, it is \emph{proved} --- every
+verdict ships with a \texttt{proof} object containing
+\texttt{engine\_sha}, \texttt{family} and the deterministically
+recomputed value.
 
-Limbile low-resource, printre care rom\^{a}na, sunt
-sub-acoperite \^{i}n benchmark-urile de ra\c{t}ionament
-matematic: MGSM \cite{mgsm} include doar 250 de iteme traduse,
-iar RoMath \cite{romath} r\u{a}m\^{a}ne principalul corpus
-rom\^{a}nesc dedicat.
+Low-resource languages, Romanian included, are under-covered
+in mathematical reasoning benchmarks: MGSM \cite{mgsm} includes
+only 250 translated items, while RoMath \cite{romath} remains
+the main dedicated Romanian corpus.
 
-\paragraph{Contribu\c{t}ii.}
+\paragraph{Contributions.}
 \begin{enumerate}
-  \item Pipeline de normalizare lingvistic\u{a} RO: diacritice,
-    ordinali, enun\c{t}uri multi-clauz\u{a}, frac\c{t}ii LaTeX
-    cuib\u{a}rite, flux de text chunk-uit.
-  \item Dispansere determinist\u{a} pe peste 408 familii de legi
-    de domeniu + ramuri simbolice (ecua\c{t}ii, derivate,
-    simplific\u{a}ri, sisteme).
-  \item Contract epistemic \texttt{dovedit}/\texttt{contestat}/
-    \texttt{necunoscut} --- motorul recunoa\c{s}te explicit ce
-    nu poate decide.
-  \item Evaluare public\u{a} reproductibil\u{a} pe RoMath-Synthetic
-    (635 iteme, 9 module tematice), cu harness deschis.
+  \item A Romanian linguistic normalization pipeline:
+    diacritics, ordinals, multi-clause statements, nested LaTeX
+    fractions, chunked text streams.
+  \item Deterministic dispatch over 408+ domain-law families
+    plus symbolic branches (equations, derivatives,
+    simplifications, systems).
+  \item An epistemic contract
+    \texttt{dovedit}/\texttt{contestat}/\texttt{necunoscut} ---
+    the engine explicitly acknowledges what it cannot decide.
+  \item A publicly reproducible evaluation on RoMath-Synthetic
+    (635 items, 9 topical modules), with an open harness.
 \end{enumerate}
 
-\section{Arhitectur\u{a}}
+\section{Architecture}
 
 \begin{lstlisting}[language=,morekeywords={}]
 q -> _norm_diac --> _norm_latex --> _resolve_fie --> dispatch
-     (diacritice)   (LaTeX/frac)    (multi-clauza)      |
+     (diacritics)   (LaTeX/frac)    (multi-clause)     |
         +---------------------------+
    worlds LAWS                verifier_sympy
-   (deterministe,             (ecuatii, identitati,
-    >408 familii: arith,       derivate, integrale,
-    comp, minmax, kth,         simplificari, polinoame)
-    cmmmc, prim, dimcheck...)
+   (deterministic,            (equations, identities,
+    >408 families: arith,      derivatives, integrals,
+    comp, minmax, kth,         simplifications,
+    lcm, primes, dimcheck...)  polynomials)
         +---------------------------+
             verdict + right + proof
             (fail-closed: necunoscut)
 \end{lstlisting}
 
-\paragraph{Anti-furt.} Pattern-urile de frazare au frontiere
-\texttt{(?!\textbackslash w)} / \texttt{(?<![a-zA-Z])} ---
-vocala \emph{e} din \emph{fac\underline{e}} nu deschide o lege;
-\texttt{simplifica\textbackslash w*} nu poate opri la
-jum\u{a}tate de cuv\^{a}nt; \texttt{pun\textbackslash w*} nu
-prinde \emph{punct} (de topire).
+\paragraph{Anti-poaching.} Phrasing patterns carry word
+boundaries \texttt{(?!\textbackslash w)} /
+\texttt{(?<![a-zA-Z])} --- the vowel \emph{e} inside the
+verb \emph{fac\underline{e}} ("makes") cannot open a law;
+\texttt{simplifica\textbackslash w*} cannot match
+mid-word; \texttt{pun\textbackslash w*} does not capture
+\emph{punct} ("melting point").
 
-\paragraph{Fail-closed.} Orice ambiguitate produce
-\texttt{necunoscut}: precizia este prioritizat\u{a} peste
-acoperire.
+\paragraph{Fail-closed.} Any ambiguity yields
+\texttt{necunoscut}: precision is prioritized over coverage.
 
-\paragraph{Normalizare de flux.} Corpusul RoMath-Synthetic este
-un flux chunk-uit la $\sim$140 caractere --- fragmente de
-r\u{a}spuns anterior \c{s}i fragmente de r\u{a}spuns propriu sunt
-lipite \^{i}n jurul \^{i}ntreb\u{a}rii. \texttt{\_norm\_artif}
-taie coada matematic\u{a} dup\u{a} ultimul \texttt{.}/\texttt{?}
-(doar dac\u{a} nu con\c{t}ine markeri de op\c{t}iuni
-\texttt{(a)}--\texttt{(d)}) \c{s}i prefixul anterior primului
-cuv\^{a}nt-cheie rom\^{a}nesc capitalizat.
+\paragraph{Stream normalization.} The RoMath-Synthetic corpus
+is a text stream chunked at $\sim$140 characters ---
+fragments of the previous answer and of the item's own answer
+are glued around each question. \texttt{\_norm\_artif} trims
+the trailing math fragment after the last \texttt{.}/\texttt{?}
+(unless it contains option markers \texttt{(a)}--\texttt{(d)})
+and the leading fragment before the first capitalized
+Romanian keyword.
 
 \section{Benchmark: RoMath-Synthetic}
 
-635 probleme generate cu generatorul RoMath \cite{romath}, pe
-9 module: \emph{arithmetic, comparison, differentiation,
-number\_theory, polynomials, unit\_conversion,
-geometry-related, sequences, word-problems}.
+635 problems generated with the RoMath generator
+\cite{romath}, over 9 modules: \emph{arithmetic, comparison,
+differentiation, number\_theory, polynomials,
+unit\_conversion, geometry-related, sequences,
+word-problems}.
 
-Comparatorul \texttt{\_syms} normalizeaz\u{a} LaTeX \^{i}n
-r\u{a}spunsurile-cheie, echivaleaz\u{a} \texttt{I}$\leftrightarrow$
-\texttt{i}, operatorul \texttt{**(...)} \c{s}i sufixe de unitate,
-cu fallback simbolic \texttt{expand()}. Rulare:
-\texttt{run\_veritas\_eval.py} (8 thread-uri, $\sim$10 min)
+The \texttt{\_syms} comparator normalizes LaTeX inside the
+reference answers, equates \texttt{I}$\leftrightarrow$
+\texttt{i}, the \texttt{**(...)} operator and unit suffixes,
+with a symbolic \texttt{expand()} fallback. Run:
+\texttt{run\_veritas\_eval.py} (8 threads, $\sim$10 min)
 $\rightarrow$ \texttt{veritas\_romath\_results.jsonl}.
 
-\section{Rezultate}
+\section{Results}
 
 \begin{table}[h]
 \centering
 \begin{tabular}{lr}
 \toprule
-Metric\u{a} & Valoare \\
+Metric & Value \\
 \midrule
-Iteme totale & 635 \\
-Dovedit (acoperire) & \textbf{100\%} \\
-Corecte (din total) & 91.3\% (580) \\
-Neverificabil$^\dagger$ & 8.7\% (55) \\
-Precizie la dovedit & \textbf{100\%} \\
-GRESIT & \textbf{0} \\
-Necunoscut & 0 \\
+Total items & 635 \\
+Proved (coverage) & \textbf{100\%} \\
+Correct (of total) & 91.3\% (580) \\
+Unverifiable$^\dagger$ & 8.7\% (55) \\
+Precision on proved & \textbf{100\%} \\
+WRONG & \textbf{0} \\
+Unknown & 0 \\
 \bottomrule
 \end{tabular}
-\caption{Rezultate finale VERITAS pe RoMath-Synthetic.
-$^\dagger$Iteme ale fluxului chunk-uit f\u{a}r\u{a} c\^{a}mp
-\texttt{answer} verificabil.}
+\caption{Final VERITAS results on RoMath-Synthetic.
+$^\dagger$Chunked-stream items lacking a verifiable
+\texttt{answer} field.}
 \label{tab:results}
 \end{table}
 
-Distribu\c{t}ie pe familii (top 15): \texttt{math~88,
-sp\_solve~51, sp\_simpl~35, closest~25, kth~25, sortc~25,
-placev~25, arith~20, sp\_diff~20, mod~20, cmmdc~20,
-divides~20, prim~20, factori~20, roundto~15}.
+Family distribution (top 15): \texttt{math~88, sp\_solve~51,
+sp\_simpl~35, closest~25, kth~25, sortc~25, placev~25,
+arith~20, sp\_diff~20, mod~20, lcm~20, divides~20, prim~20,
+factori~20, roundto~15}.
 
-\subsection{Regresii interne (non-RoMath)}
+\subsection{Internal regressions (non-RoMath)}
 
 \begin{table}[h]
 \centering
 \begin{tabular}{lr}
 \toprule
-Baterie & Rezultat \\
+Battery & Result \\
 \midrule
 \texttt{verify\_battery} & 665/665 \\
 \texttt{verify\_epistemic} & 33/33 \\
 \texttt{property\_battery} & 200/200 \\
 \bottomrule
 \end{tabular}
-\caption{Baterii de regresie permanente (aserciuni HTTP).}
+\caption{Permanent regression batteries (HTTP assertions).}
 \label{tab:batteries}
 \end{table}
 
-\subsection{Traiectoria corect\u{a}rii}
+\subsection{Correction trajectory}
 
-De la baseline-ul ini\c{t}ial (32.9\% acoperire, 13.9\%
-precizie --- motorul invoca un fallback LLM pe fraz\u{a}ri
-necunoscute) la run-ul final (100\%/100\%) prin 11 batch-uri
-de fixuri. Defectele tipice g\u{a}site de benchmark:
+From the initial baseline (32.9\% coverage, 13.9\% precision
+--- the engine invoked an LLM fallback on unknown phrasings)
+to the final run (100\%/100\%) through 11 fix batches.
+Typical defects surfaced by the benchmark:
 
 \begin{itemize}
-  \item \textbf{Normalizare}: traducere \texttt{left}
-    $\rightarrow$ \emph{r\u{a}mas} ce corupea
-    \texttt{\textbackslash left(} \^{i}nainte de strip LaTeX;
-    regula \emph{ultimul punct} blocat\u{a} de lookbehind pe
-    cifre (\texttt{1440000.} nu e zecimal\u{a}); span-uri
-    \texttt{[^.;]} ce se opreau pe \texttt{0.3}.
-  \item \textbf{Substitu\c{t}ie multi-clauz\u{a}}: markerul de
-    op\c{t}iune \texttt{(c)} luat drept apel de func\c{t}ie;
-    articolul \emph{a} confundat cu variabila \texttt{a};
-    anotarea \texttt{name=val} pentru \texttt{sortc}/\texttt{kth}.
-  \item \textbf{Conectori}: \emph{din ecua\c{t}iile},
-    \emph{d\^{a}ndu-se}, \emph{\^{i}n raport} (f\u{a}r\u{a}
-    \emph{cu v}) --- literele conectorilor deveneau simboluri
+  \item \textbf{Normalization}: the \texttt{left}
+    $\rightarrow$ \emph{r\u{a}mas} ("remaining") translation
+    corrupted \texttt{\textbackslash left(} before LaTeX
+    stripping; the \emph{last-dot} rule was blocked by a digit
+    lookbehind (\texttt{1440000.} is not a decimal); span
+    patterns \texttt{[^.;]} stopped on \texttt{0.3}.
+  \item \textbf{Multi-clause substitution}: the \texttt{(c)}
+    option marker was parsed as a function call; the article
+    \emph{a} was confused with variable \texttt{a};
+    \texttt{name=val} annotation for
+    \texttt{sortc}/\texttt{kth}.
+  \item \textbf{Connectors}: \emph{din ecua\c{t}iile} ("from
+    the equations"), \emph{d\^{a}ndu-se} ("given"),
+    \emph{\^{i}n raport} ("with respect to", without
+    \emph{cu v}) --- connector letters became symbols
     (\texttt{I*a*c*d*l*n*t*u*exp(2)}).
-  \item \textbf{Legi}: \texttt{pun\textbackslash w*} vs
-    \emph{punct}; \texttt{sortc} pe tokenuri variabile;
-    LCM pe frac\c{t}ii; \texttt{coeff(var,0)} pentru termen
-    liber; sisteme \texttt{EXPR=EXPR}.
+  \item \textbf{Laws}: \texttt{pun\textbackslash w*} vs
+    \emph{punct}; \texttt{sortc} over variable tokens; LCM
+    over fractions; \texttt{coeff(var,0)} for the constant
+    term; \texttt{EXPR=EXPR} systems.
 \end{itemize}
 
-\section{Lucr\u{a}ri \^{i}nrudite}
+\section{Related Work}
 
 \begin{table}[h]
 \centering\small
 \begin{tabular}{llll}
 \toprule
-Sistem & Abordare & RO & Not\u{a} \\
+System & Approach & RO & Note \\
 \midrule
-GPT-4 / o1 \cite{gpt4} & generare + CoT & indirect (MGSM) & probabilistic \\
-Minerva \cite{minerva} & generare matematic\u{a} & nu & benchmark EN \\
-RoMath \cite{romath} & b\^{a}nci + baselines & da & corpus \\
-RoBERT/RoGPT \cite{robert} & LM rom\^{a}nesc & nu & f\u{a}r\u{a} matem. \\
-Lean/Isabelle \cite{lean} & formalizare total\u{a} & nu & expertiz\u{a} \\
-\textbf{VERITAS} & \textbf{verificare determinist\u{a}} & \textbf{da} &
+GPT-4 / o1 \cite{gpt4} & generation + CoT & indirect (MGSM) & probabilistic \\
+Minerva \cite{minerva} & math generation & no & EN benchmark \\
+RoMath \cite{romath} & banks + baselines & yes & corpus \\
+RoBERT/RoGPT \cite{robert} & Romanian LM & no & no math \\
+Lean/Isabelle \cite{lean} & full formalization & no & expert work \\
+\textbf{VERITAS} & \textbf{deterministic verification} & \textbf{yes} &
 \textbf{fail-closed} \\
 \bottomrule
 \end{tabular}
-\caption{Pozi\c{t}ionare fa\c{t}\u{a} de sisteme \^{i}nrudite.}
+\caption{Positioning against related systems.}
 \label{tab:related}
 \end{table}
 
-\section{Limit\u{a}ri}
+\section{Limitations}
 
-55 iteme (8.7\%) sunt neverificabile din cauza formatului
-corpusului (flux chunk-uit --- \texttt{answer} lipse\c{s}te
-fizic); pe subsetul verificabil acurate\c{t}ea este 100\%.
-Acoperirea depinde de familia de legi --- fraze noi produc
-\texttt{necunoscut} (by design: costul este acoperirea, nu
-corectitudinea). Motorul este single-language RO; extensia la
-alte limbi cere legi/fraze noi, de\c{s}i ramurile simbolice
-sunt limbi-agnostice.
+55 items (8.7\%) are unverifiable due to the corpus format
+(chunked stream --- the \texttt{answer} field is physically
+missing); on the verifiable subset accuracy is 100\%.
+Coverage depends on the law family --- novel phrasings yield
+\texttt{necunoscut} (by design: the cost is coverage, not
+correctness). The engine is single-language RO; extending to
+other languages requires new laws/phrasings, although the
+symbolic branches are language-agnostic.
 
-\section{Reproductibilitate}
+\section{Reproducibility}
 
-Snapshot public\footnote{\url{https://github.com/codvali/veritas-romath-eval}}: harness complet
-(\texttt{problems.jsonl}, \texttt{run\_veritas\_eval.py},
-rezultate, cele trei baterii HTTP, \texttt{REPORT.md}).
-Commit de stare: \texttt{61d8506} (patch11 --- 635/635
-dovedit + 665+33+200 verde). Jurnal de fixuri:
+Public
+snapshot\footnote{\url{https://github.com/codvali/veritas-romath-eval},
+CC-BY-NC-4.0}: complete harness (\texttt{problems.jsonl},
+\texttt{run\_veritas\_eval.py}, results, the three HTTP
+batteries, \texttt{REPORT.md}). Reproducing the numbers
+requires a running VERITAS endpoint
+(\texttt{VERITAS\_URL} env or \texttt{localhost:7860});
+the engine itself is not public. Engine commit:
+\texttt{61d8506} (patch11 --- 635/635 proved + 665+33+200
+green). Fix journal:
 \texttt{docs/features/romath\_eval\_fixes.md}.
 
 \begin{thebibliography}{9}
