@@ -1,5 +1,7 @@
 # VERITAS × RoMath-Synthetic — eval-harness public
 
+**Repo:** https://github.com/codvali/veritas-romath-eval
+
 Reproducerea benchmark-ului **VERITAS** (motor de verificare
 simbolică deterministă) pe **635 probleme matematice în limba
 română** generate cu RoMath-Synthetic
