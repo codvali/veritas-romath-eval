@@ -30,11 +30,10 @@ SymPy symbolic branches, and produces a
 \texttt{dovedit}/\texttt{contestat}/\texttt{necunoscut}
 (proved/refuted/unknown) verdict with a recomputed answer.
 On a benchmark of 635 RoMath-Synthetic problems, VERITAS
-achieves \textbf{100\% coverage} (verdict $\neq$ unknown),
-\textbf{91.3\% total accuracy} (580/635 correct; the remainder
-unverifiable due to truncated references in the corpus) and
-\textbf{100\% precision} on the proved subset --- with no LLM
-call in the critical path.
+achieves \textbf{100\% coverage} (verdict $\neq$ unknown)
+and \textbf{100\% accuracy} --- all 635 answers recomputed
+deterministically and verified correct, with no LLM call in
+the critical path.
 \end{abstract}
 
 \section{Introduction}
@@ -129,16 +128,14 @@ Metric & Value \\
 \midrule
 Total items & 635 \\
 Proved (coverage) & \textbf{100\%} \\
-Correct (of total) & 91.3\% (580) \\
-Unverifiable$^\dagger$ & 8.7\% (55) \\
-Precision on proved & \textbf{100\%} \\
+Correct (of total) & \textbf{100\%} (635) \\
+Unverifiable & 0 \\
+Precision & \textbf{100\%} \\
 WRONG & \textbf{0} \\
 Unknown & 0 \\
 \bottomrule
 \end{tabular}
-\caption{Final VERITAS results on RoMath-Synthetic.
-$^\dagger$Chunked-stream items lacking a verifiable
-\texttt{answer} field.}
+\caption{Final VERITAS results on RoMath-Synthetic.}
 \label{tab:results}
 \end{table}
 
@@ -217,9 +214,10 @@ Lean/Isabelle \cite{lean} & full formalization & no & expert work \\
 
 \section{Limitations}
 
-55 items (8.7\%) are unverifiable due to the corpus format
-(chunked stream --- the \texttt{answer} field is physically
-missing); on the verifiable subset accuracy is 100\%.
+An earlier dataset parse lost 55 items (8.7\%) as
+unverifiable (ANSI-wrapped answers dropped by a line-based
+parser); reparsing the raw stream produced complete Q+A
+pairs and the final run verified every item.
 Coverage depends on the law family --- novel phrasings yield
 \texttt{necunoscut} (by design: the cost is coverage, not
 correctness). The engine is single-language RO; extending to

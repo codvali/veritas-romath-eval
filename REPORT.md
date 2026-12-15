@@ -72,14 +72,19 @@ artefact înghețat — recomandăm al doilea).
 | dovedit (acoperire) | 209 (32.9%) | **635 (100%)** |
 | necunoscut | 365 (57.5%) | **0** |
 | timeout | 61 (9.6%) | 0 |
-| **corecte / total** | 29 (4.6%) | **580 (91.3%)** |
-| neverificabil¹ | — | 55 (8.7%) |
-| **precizie la dovedit** | 29/209 (13.9%) | **580/580 (100%)** |
+| **corecte / total** | 29 (4.6%) | **635 (100%)** |
+| neverificabil¹ | — | **0** |
+| **precizie la dovedit** | 29/209 (13.9%) | **635/635 (100%)** |
 | GRESIT | 180 | **0** |
 
-¹ `neverificabil` = rânduri din fluxul chunk-uit (~140 char)
-unde câmpul `answer` e gol sau trunchiat — răspunsul de
-referință nu există fizic, nu e eșec de motor.
+¹ La prima publicare erau 55 `neverificabil` — s-a dovedit
+a fi un **bug al parserului**, nu al corpusului: răspunsurile
+marcate ANSI-verde în `romath_eval_raw.txt` care se
+împachetau pe două linii erau pierdute de parserul
+linie-cu-linie (fragmentul de răspuns rămânea lipit în
+întrebare). Parser rescris pe stream integral → 635/635
+iteme cu Q+A complete; comparator extins (literă↔literă,
+`Fie var` din ecuație liniară, `.` zecimal vs `.` de frază).
 
 Regresii interne (verde la final):
 `verify_battery` 665/665 · `verify_epistemic` 33/33 ·

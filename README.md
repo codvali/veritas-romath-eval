@@ -17,14 +17,15 @@ cosmaadrian/romath, Apache 2.0).
 |---|---|
 | Iteme | 635 |
 | Dovedit (acoperire) | **635 (100%)** |
-| Necunoscut (fail-closed) | 0 |
-| Corecte | 580 (91.3%) |
-| Neverificabil¹ | 55 (8.7%) |
-| Precizie la dovedit | 580/580 = **100%** |
+| Corecte | **635 (100%)** |
+| Precizie | **635/635 = 100%** |
 | GRESIT | **0** |
+| Necunoscut / Neverificabil | 0 / 0 |
 
-¹ Rânduri ale fluxului chunk-uit unde câmpul `answer` lipsește
-sau e trunchiat — referința nu există fizic.
+> Dataset regenerat din `romath_eval_raw.txt` cu parser
+> corectat (răspunsurile ANSI-wrapped erau pierdute de
+> parserul linie-cu-linie → 55 iteme neverificabile la
+> prima publicare). Toate cele 635 au acum Q+A complete.
 
 Regresii interne: `verify_battery` 665/665 ·
 `verify_epistemic` 33/33 · `property_battery` 200/200.

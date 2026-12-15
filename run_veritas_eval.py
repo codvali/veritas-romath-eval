@@ -96,10 +96,26 @@ def _fie_value(question, var):
          .replace("\u021b", "t")
     for _ in range(8):
         consts = {}
+        # 'Fie <expr liniara in var> = 0' — rezolva var
+        for m in re.finditer(
+                r"\bfie\s+([-+0-9*/().\s]+[a-zA-Z][-+0-9*/()."
+                r"\sa-zA-Z]*)\s*=\s*0\s*\.", q, re.I):
+            expr = m.group(1).strip()
+            try:
+                import sympy as _sp
+                vs = list(_sp.sympify(expr).free_symbols)
+                if len(vs) == 1:
+                    sols = _sp.solve(
+                        _sp.Eq(_sp.sympify(expr), 0), vs[0])
+                    if len(sols) == 1:
+                        consts[str(vs[0])] = float(sols[0])
+            except Exception:
+                pass
         for m in re.finditer(
                 r"\bfie\s+([a-zA-Z]\w*)\s*(?:=\s*|"
                 r"definit\s+ca(?:\s+fiind)?\s*)"
-                r"([^=.;]+?)\s*\.", q, re.I):
+                r"((?:[^=.;]|(?<=\d)\.(?=\d))+?)"
+                r"\s*\.(?!\d)", q, re.I):
             name, expr = m.group(1), m.group(2).strip()
             if re.fullmatch(r"[-+0-9*/().%\s]+", expr):
                 try:
@@ -155,6 +171,11 @@ def correct(row):
         A, B = _numlist(ans), _numlist(got)
         if A and B and _close_multi(A, B):
             return True
+    # litera-la-litera: motorul a intors direct optiunea
+    # ('a' vs 'a') — comparatie de etichete
+    if re.fullmatch(r"\s*[a-zA-Z]\s*", str(ans)) and \
+            re.fullmatch(r"\s*[a-zA-Z]\s*", str(got or '')):
+        return str(ans).strip() == str(got).strip()
     # raspuns literal = nume de variabila ('d', 'r', 'f')
     # -> evaluam definitia 'Fie v = expr' din enunt
     if re.fullmatch(r"\s*[a-zA-Z]\s*", str(ans)):

@@ -22,9 +22,9 @@
 {"module": "train/algebra__polynomial_roots", "question": "Presupunem că -12*q**3 + 1304*q**2 + 1776*q - 1760 = 0. Calculează valoarea lui q.", "answer": "-2, 2/3, 110"}
 {"module": "train/algebra__polynomial_roots", "question": "Presupunem că 5*g**4/4 - 163*g**3/2 + 6065*g**2/4 - 5925*g + 1125 = 0. Găsește valoarea lui g.", "answer": "1/5, 5, 30"}
 {"module": "train/algebra__polynomial_roots", "question": "Factorizează -36*z**2 - 62300*z + 187224.", "answer": "-4*(z - 3)*(9*z + 15602)"}
-{"module": "train/algebra__polynomial_roots", "question": "Factorizați 4*u**5 - 92*u**4 + 252*u**3 - 244*u**2 + 80*u.  4*u*(u -", "answer": ""}
-{"module": "train/algebra__polynomial_roots_composed", "question": "20)*(u - 1)**3 Fie o(z) = 2*z**3 + 10*z**2 + z - 13. Fie j(f) = 2*f**3 + 12*f**2 - 14. Fie l(i) = -6*j(i) + 4*o(i). Factorizează l(u).  -4*(u - 1)*(u + 1)*(u +", "answer": ""}
-{"module": "train/algebra__polynomial_roots_composed", "question": "8) Fie q(i) a doua derivată a expresiei \\( -5/42 \\cdot i^{4} + 0 \\cdot i^{2} + 0 + 2/21 \\cdot i^{3} + 2 \\cdot i \\). Fie q(c) = 0. Calculați valoarea lui c.", "answer": "0, 2/5"}
+{"module": "train/algebra__polynomial_roots", "question": "Factorizați 4*u**5 - 92*u**4 + 252*u**3 - 244*u**2 + 80*u.", "answer": "4*u*(u - 20)*(u - 1)**3"}
+{"module": "train/algebra__polynomial_roots_composed", "question": "Fie o(z) = 2*z**3 + 10*z**2 + z - 13. Fie j(f) = 2*f**3 + 12*f**2 - 14. Fie l(i) = -6*j(i) + 4*o(i). Factorizează l(u).", "answer": "-4*(u - 1)*(u + 1)*(u + 8)"}
+{"module": "train/algebra__polynomial_roots_composed", "question": "Fie q(i) a doua derivată a expresiei \\( -5/42 \\cdot i^{4} + 0 \\cdot i^{2} + 0 + 2/21 \\cdot i^{3} + 2 \\cdot i \\). Fie q(c) = 0. Calculați valoarea lui c.", "answer": "0, 2/5"}
 {"module": "train/algebra__polynomial_roots_composed", "question": "Fie g(y) = 32*y**2 + 98*y + 50. Fie b(w) = w. Fie o(t) = 36*b(t) - 2*g(t). Factorizați o(m).", "answer": "-4*(4*m + 5)**2"}
 {"module": "train/algebra__polynomial_roots_composed", "question": "Fie -5 - 9 = -7 \\cdot b. Fie -j + j^{4} - 2 \\cdot j^{5} + 172 \\cdot j^{2} - 173 \\cdot j^{b} - j^{3} + 4 \\cdot j^{3} + 0 \\cdot j^{5} = 0. Află valoarea lui j.", "answer": "-1, -1/2, 0, 1"}
 {"module": "train/algebra__polynomial_roots_composed", "question": "Factorizează 0 \\cdot i^{3} + 0 + 1/7 \\cdot i^{5} - 4/7 \\cdot i^{2} + 0 \\cdot i + 3/7 \\cdot i^{4}.", "answer": "i**2*(i - 1)*(i + 2)**2/7"}
@@ -35,10 +35,10 @@
 {"module": "train/algebra__sequence_next_term", "question": "Care este următorul numar în -8757206, -8757289, -8757386, -8757503, -8757646, -8757821?", "answer": "-8758034"}
 {"module": "train/algebra__sequence_nth_term", "question": "Care este al x-lea termen din -65, -279, -629, -1109, -1713, -2435, -3269?", "answer": "x**3 - 74*x**2 + x + 7"}
 {"module": "train/algebra__sequence_nth_term", "question": "Care este al h-lea termen din -508, -507, -506, -505?", "answer": "h - 509"}
-{"module": "train/algebra__sequence_nth_term", "question": "Care este al d-lea termen din -2435, -2472, -2509, -2546?  -37*d -", "answer": ""}
-{"module": "train/algebra__sequence_nth_term", "question": "2398 Care este al v-lea termen din -98, -393, -908, -1667, -2694, -4013?", "answer": "-4*v**3 - 86*v**2 - 9*v + 1"}
-{"module": "train/algebra__sequence_nth_term", "question": "Care este al w-lea termen din -1453, -1010, -275, 752, 2071?  146*w**2 +", "answer": ""}
-{"module": "train/arithmetic__add_or_sub", "question": "5*w - 1604 Totalul lui -270599103.0643 și a lui 3.", "answer": "-270599100.0643"}
+{"module": "train/algebra__sequence_nth_term", "question": "Care este al d-lea termen din -2435, -2472, -2509, -2546?", "answer": "-37*d - 2398"}
+{"module": "train/algebra__sequence_nth_term", "question": "Care este al v-lea termen din -98, -393, -908, -1667, -2694, -4013?", "answer": "-4*v**3 - 86*v**2 - 9*v + 1"}
+{"module": "train/algebra__sequence_nth_term", "question": "Care este al w-lea termen din -1453, -1010, -275, 752, 2071?", "answer": "146*w**2 + 5*w - 1604"}
+{"module": "train/arithmetic__add_or_sub", "question": "Totalul lui -270599103.0643 și a lui 3.", "answer": "-270599100.0643"}
 {"module": "train/arithmetic__add_or_sub", "question": "Care este -37564604 plus 16308?", "answer": "-37548296"}
 {"module": "train/arithmetic__add_or_sub", "question": "Cât este -456240068155 plus 1282?", "answer": "-456240066873"}
 {"module": "train/arithmetic__add_or_sub", "question": "Totalul lui -37.037704681 și a lui 1028.", "answer": "990.962295319"}
@@ -83,17 +83,17 @@
 {"module": "train/arithmetic__simplify_surd", "question": "Simplifică 2 \\cdot \\frac{(\\frac{(3 \\cdot \\sqrt\\{350\\})}{\\sqrt\\{10\\}})}{(5 \\cdot \\frac{\\sqrt\\{10\\}}{\\sqrt\\{2\\}})}.", "answer": "6*sqrt(7)/5"}
 {"module": "train/arithmetic__simplify_surd", "question": "Simplificați \\frac{\\sqrt\\{204\\}}{(\\frac{\\sqrt\\{60\\}}{\\sqrt\\{5\\}})} - 4 \\cdot (2 + \\sqrt\\{17\\}).", "answer": "-3*sqrt(17) - 8"}
 {"module": "train/arithmetic__simplify_surd", "question": "Simplifică \\frac{(\\sqrt\\{56\\} \\cdot -1)}{(\\sqrt\\{72\\} - \\sqrt\\{72\\} \\cdot -3)}.", "answer": "-sqrt(7)/12"}
-{"module": "train/calculus__differentiate", "question": "Calculează prima derivată a expresiei \\( 16011 \\cdot o^{4} - 10314 \\).  \\(", "answer": ""}
-{"module": "train/calculus__differentiate", "question": "64044 \\cdot o^{3} \\) Calculați a doua derivată a expresiei \\( - 2327375 \\cdot w^{2} \\cdot x - 9 \\cdot w \\cdot x - 68 \\cdot w - x + 34 \\) în raport cu w.  \\( - 4654750", "answer": ""}
-{"module": "train/calculus__differentiate", "question": "\\cdot x \\) Calculați prima derivată a expresiei \\( 831281 \\cdot z^{3} + 794928 \\).", "answer": "\\( 2493843 \\cdot z^{2} \\)"}
+{"module": "train/calculus__differentiate", "question": "Calculează prima derivată a expresiei \\( 16011 \\cdot o^{4} - 10314 \\).", "answer": "\\( 64044 \\cdot o^{3} \\)"}
+{"module": "train/calculus__differentiate", "question": "Calculați a doua derivată a expresiei \\( - 2327375 \\cdot w^{2} \\cdot x - 9 \\cdot w \\cdot x - 68 \\cdot w - x + 34 \\) în raport cu w.", "answer": "\\( - 4654750 \\cdot x \\)"}
+{"module": "train/calculus__differentiate", "question": "Calculați prima derivată a expresiei \\( 831281 \\cdot z^{3} + 794928 \\).", "answer": "\\( 2493843 \\cdot z^{2} \\)"}
 {"module": "train/calculus__differentiate", "question": "Calculează a treia derivată a expresiei \\( - 22767499 \\cdot z^{3} + 370452749 \\cdot z^{2} \\) în raport cu z.", "answer": "\\( -136604994 \\)"}
-{"module": "train/calculus__differentiate", "question": "Calculează prima derivată a expresiei \\( 275 \\cdot c + 3853 \\).  \\( 275", "answer": ""}
-{"module": "train/calculus__differentiate_composed", "question": "\\) Calculează a treia derivată a expresiei \\( 25 \\cdot r^{2} - 7 \\cdot r^{3} + 6 - 10 + 2 - 106 \\cdot r^{4} + 1 + 8 \\cdot r^{3} \\) în raport cu r.  \\( 6 -", "answer": ""}
-{"module": "train/calculus__differentiate_composed", "question": "2544 \\cdot r \\) Care este derivata expresiei \\( -6 \\cdot t^{2} - 91 + 109 - 3 \\cdot t^{2} \\) în raport cu t?", "answer": "\\( - 18 \\cdot t \\)"}
+{"module": "train/calculus__differentiate", "question": "Calculează prima derivată a expresiei \\( 275 \\cdot c + 3853 \\).", "answer": "\\( 275 \\)"}
+{"module": "train/calculus__differentiate_composed", "question": "Calculează a treia derivată a expresiei \\( 25 \\cdot r^{2} - 7 \\cdot r^{3} + 6 - 10 + 2 - 106 \\cdot r^{4} + 1 + 8 \\cdot r^{3} \\) în raport cu r.", "answer": "\\( 6 - 2544 \\cdot r \\)"}
+{"module": "train/calculus__differentiate_composed", "question": "Care este derivata expresiei \\( -6 \\cdot t^{2} - 91 + 109 - 3 \\cdot t^{2} \\) în raport cu t?", "answer": "\\( - 18 \\cdot t \\)"}
 {"module": "train/calculus__differentiate_composed", "question": "Diferentiați expresia \\( -40 \\cdot r^{4} + 72 \\cdot r^{4} - 33 \\cdot r^{4} + 99 + 91 - r \\) în raport cu r.", "answer": "\\( - 4 \\cdot r^{3} - 1 \\)"}
 {"module": "train/calculus__differentiate_composed", "question": "Fie p(t) a doua derivată a expresiei \\( 83 \\cdot t^{3} - 739 \\cdot t^{2} + 256 \\cdot t + 3 \\). Diferentiați expresia \\( p{\\left(q \\right)} \\) în raport cu q.", "answer": "\\( 498 \\)"}
 {"module": "train/calculus__differentiate_composed", "question": "Găsește a treia derivată a expresiei \\( 0 \\cdot v^{2} - 28 \\cdot v^{2} + 2 \\cdot v^{2} + 3 \\cdot v^{6} \\) în raport cu v.", "answer": "\\( 360 \\cdot v^{3} \\)"}
-{"module": "train/comparison__closest", "question": "Care este cea mai apropiată valoare față de -1?  (a) 0.5  (b) -67  (c) 4", "answer": "a"}
+{"module": "train/comparison__closest", "question": "Care este cea mai apropiată valoare față de -1? (a) 0.5 (b) -67 (c) 4", "answer": "a"}
 {"module": "train/comparison__closest", "question": "Care este cea mai apropiată valoare față de 2/5 dintre numerele -0.044, 133, -3?", "answer": "-0.044"}
 {"module": "train/comparison__closest", "question": "Care este cea mai apropiată valoare față de 12.7 dintre numerele 0.3, 0.2, 4?", "answer": "4"}
 {"module": "train/comparison__closest", "question": "Care este cea mai apropiată valoare față de -0.4 dintre numerele 0.1, -2/7, -6?", "answer": "-2/7"}
@@ -105,9 +105,9 @@
 {"module": "train/comparison__closest_composed", "question": "Fie h = 31 + -30.36. Fie d = h - 0.04. Fie c = d + 2.4. Care este cea mai apropiată valoare față de 2/5 dintre numerele -3/7, c, -3?", "answer": "-3/7"}
 {"module": "train/comparison__kth_biggest", "question": "Care este al doilea cel mai mic număr dintre numerele 0.14618, 108, -1?", "answer": "0.14618"}
 {"module": "train/comparison__kth_biggest", "question": "Care este al șaselea cel mai mare număr dintre numerele 70676, -2, 0.5, 10, -0.4, -5, 1.8?", "answer": "-2"}
-{"module": "train/comparison__kth_biggest", "question": "Care este al treilea cel mai mic număr?  (a) -0.091  (b) 0.06  (c) -29/7", "answer": "b"}
-{"module": "train/comparison__kth_biggest", "question": "Care este al treilea cel mai mic număr?  (a) 17  (b) 0  (c) 0.8  (d) 2/7", "answer": "c"}
-{"module": "train/comparison__kth_biggest", "question": "Care este al treilea cel mai mic număr?  (a) 2/9  (b) 112  (c) 5/3  (d) 0.08 (e) 0.3", "answer": "e"}
+{"module": "train/comparison__kth_biggest", "question": "Care este al treilea cel mai mic număr? (a) -0.091 (b) 0.06 (c) -29/7", "answer": "b"}
+{"module": "train/comparison__kth_biggest", "question": "Care este al treilea cel mai mic număr? (a) 17 (b) 0 (c) 0.8 (d) 2/7", "answer": "c"}
+{"module": "train/comparison__kth_biggest", "question": "Care este al treilea cel mai mic număr? (a) 2/9 (b) 112 (c) 5/3 (d) 0.08 (e) 0.3", "answer": "e"}
 {"module": "train/comparison__kth_biggest_composed", "question": "Fie g = 14.13 + -14. Fie h = -7.13 + g. Care este al doilea cel mai mare număr dintre numerele h, 0.3, -1/4?", "answer": "-1/4"}
 {"module": "train/comparison__kth_biggest_composed", "question": "Fie x = -3 - -3.1. Fie l = x + -0.1. Care este al doilea cel mai mare număr dintre numerele l, -0.3, -1/6?", "answer": "-1/6"}
 {"module": "train/comparison__kth_biggest_composed", "question": "Fie l = -5 - 13. Fie p = l - -12. Fie r = p - -1. Care este al treilea cel mai mare număr dintre numerele r, -10, -3/5?", "answer": "-10"}
@@ -125,11 +125,11 @@
 {"module": "train/comparison__pair_composed", "question": "Fie f = 0.2 + -0.1. Fie z definit ca fiind \\frac{13}{5} - \\frac{(-32)}{80}. Este z cel mult la fel de mare ca f?", "answer": "False"}
 {"module": "train/comparison__sort", "question": "Puneți numerele -5/6, -2/3, 1/7, -0.189, 2/51 în ordine descrescătoare.", "answer": "1/7, 2/51, -0.189, -2/3, -5/6"}
 {"module": "train/comparison__sort", "question": "Sortează numerele 7, -32, -23, 3.", "answer": "-32, -23, 3, 7"}
-{"module": "train/comparison__sort", "question": "Sortați -0.2, 16942, -1078.4 în ordine descrescătoare.  16942, -0.2,", "answer": ""}
-{"module": "train/comparison__sort", "question": "-1078.4 Puneți -705, -1, -0.5 în ordine descrescătoare.", "answer": "-0.5, -1, -705"}
-{"module": "train/comparison__sort", "question": "Pune 35, 256, -2, 4, -13, 6 în ordine descrescătoare.  256, 35, 6, 4, -2,", "answer": ""}
-{"module": "train/comparison__sort_composed", "question": "-13 Fie x = 1186 - 1158. Puneți 33, -0.1, x în ordine crescătoare.  -0.1, x,", "answer": ""}
-{"module": "train/comparison__sort_composed", "question": "33 Fie n = -33 + 30. Fie -z = 3 \\cdot z - 16. Sortați n, -5, z în ordine crescătoare.", "answer": "-5, n, z"}
+{"module": "train/comparison__sort", "question": "Sortați -0.2, 16942, -1078.4 în ordine descrescătoare.", "answer": "16942, -0.2, -1078.4"}
+{"module": "train/comparison__sort", "question": "Puneți -705, -1, -0.5 în ordine descrescătoare.", "answer": "-0.5, -1, -705"}
+{"module": "train/comparison__sort", "question": "Pune 35, 256, -2, 4, -13, 6 în ordine descrescătoare.", "answer": "256, 35, 6, 4, -2, -13"}
+{"module": "train/comparison__sort_composed", "question": "Fie x = 1186 - 1158. Puneți 33, -0.1, x în ordine crescătoare.", "answer": "-0.1, x, 33"}
+{"module": "train/comparison__sort_composed", "question": "Fie n = -33 + 30. Fie -z = 3 \\cdot z - 16. Sortați n, -5, z în ordine crescătoare.", "answer": "-5, n, z"}
 {"module": "train/comparison__sort_composed", "question": "Fie 4 \\cdot d + 48 - 26 = 5 \\cdot l, -6 = 3 \\cdot l. Puneți 3, 13, d în ordine descrescătoare.", "answer": "13, 3, d"}
 {"module": "train/comparison__sort_composed", "question": "Fie 0 = 2 \\cdot f - 0 \\cdot f - 4. Puneți numerele f, -5, -1 în ordine descrescătoare.", "answer": "f, -1, -5"}
 {"module": "train/comparison__sort_composed", "question": "Fie g = 63 + -21. Sortați numerele -5, 1, 4, g în ordine descrescătoare.", "answer": "g, 4, 1, -5"}
@@ -205,8 +205,8 @@
 {"module": "train/numbers__list_prime_factors", "question": "Enumerați factorii primi ai numarului 87438.", "answer": "2, 3, 13, 19, 59"}
 {"module": "train/numbers__list_prime_factors_composed", "question": "Fie n definit ca fiind 2 \\cdot 2 + (-3 - -1). Fie b definit ca fiind -32 + 0 + \\frac{n}{2}. Fie i = -22 - b. Enumerați factorii primi ai numarului i.", "answer": "3"}
 {"module": "train/numbers__list_prime_factors_composed", "question": "Fie l(r) prima derivată a expresiei \\( 2 \\cdot r - 6 - 1/3 \\cdot r^{3} + 17 \\cdot r^{4} + 0 \\cdot r^{2} \\). Enumeră factorii primi ai numarului l(1).", "answer": "3, 23"}
-{"module": "train/numbers__list_prime_factors_composed", "question": "Fie l = 3196 - 1558. Care sunt factorii primi ai numarului l?  2, 3, 7,", "answer": ""}
-{"module": "train/numbers__list_prime_factors_composed", "question": "13 Fie g definit ca fiind 2562 - 1 \\cdot (-6 - -3). Fie m = 4197 - g. Enumerați factorii primi ai numarului m.", "answer": "2, 3, 17"}
+{"module": "train/numbers__list_prime_factors_composed", "question": "Fie l = 3196 - 1558. Care sunt factorii primi ai numarului l?", "answer": "2, 3, 7, 13"}
+{"module": "train/numbers__list_prime_factors_composed", "question": "Fie g definit ca fiind 2562 - 1 \\cdot (-6 - -3). Fie m = 4197 - g. Enumerați factorii primi ai numarului m.", "answer": "2, 3, 17"}
 {"module": "train/numbers__list_prime_factors_composed", "question": "Fie a definit ca fiind \\frac{8}{(-6)} \\cdot (3 + 0). Fie i(h) = 2 - h. Enumerați factorii primi ai numarului i(a).", "answer": "2, 3"}
 {"module": "train/numbers__place_value", "question": "Care este cifra sutelor de mii a numărului 860694394?", "answer": "6"}
 {"module": "train/numbers__place_value", "question": "Care este cifra unităților a numărului 79742322?", "answer": "2"}
@@ -231,8 +231,8 @@
 {"module": "train/polynomials__add", "question": "Fie b(p) = -3*p**3 - 2*p**2. Fie d(u) = -9*u**3 - 6*u**2 + 1. Cât este -11*b(v) + 4*d(v)?", "answer": "-3*v**3 - 2*v**2 + 4"}
 {"module": "train/polynomials__add", "question": "Fie f(a) = -262*a**2 + 10*a - 5. Fie l(u) = -393*u**2 + 14*u - 7. Calculați 7*f(j) - 5*l(j).", "answer": "131*j**2"}
 {"module": "train/polynomials__add", "question": "Fie 5 \\cdot g - 20 = -5 \\cdot t, -4 \\cdot t - g - 5 = -12. Fie y(m) = -9*m**2. Fie x(d) = d - 1. Determinați t*x(l) - y(l).", "answer": "9*l**2 + l - 1"}
-{"module": "train/polynomials__add", "question": "Fie l(a) = 10*a + 5. Fie q(g) = -11*g - 7. Calculați 3*l(v) + 2*q(v).  8*v", "answer": ""}
-{"module": "train/polynomials__add", "question": "+ 1 Fie x(g) = 7*g - 2. Fie a(k) = -k - 5. Fie l definit ca a(-10). Fie b = -8 + 6. Fie i(r) = 3*r - 1. Calculează b*x(y) + l*i(y).", "answer": "y - 1"}
+{"module": "train/polynomials__add", "question": "Fie l(a) = 10*a + 5. Fie q(g) = -11*g - 7. Calculați 3*l(v) + 2*q(v).", "answer": "8*v + 1"}
+{"module": "train/polynomials__add", "question": "Fie x(g) = 7*g - 2. Fie a(k) = -k - 5. Fie l definit ca a(-10). Fie b = -8 + 6. Fie i(r) = 3*r - 1. Calculează b*x(y) + l*i(y).", "answer": "y - 1"}
 {"module": "train/polynomials__coefficient_named", "question": "Rearanjează (0 + 1 + 0) \\cdot (0 + 5 - 3) \\cdot (-4 + k + 4) \\cdot (-93 + 1420 + 44) în forma i + m \\cdot k și calculează m.", "answer": "2742"}
 {"module": "train/polynomials__coefficient_named", "question": "Rearanjează 51 \\cdot s^{3} - 167 - 2 \\cdot s + 2 \\cdot s^{3} + 167 - s^{2} + 4 \\cdot s^{2} ca r \\cdot s^{3} + m \\cdot s^{2} + y + q \\cdot s și calculează q.", "answer": "-2"}
 {"module": "train/polynomials__coefficient_named", "question": "Rearanjează (-3 + 12 + 4) \\cdot (-2 \\cdot u^{2} + 4 \\cdot u - 4 \\cdot u) \\cdot (2 + 3 - 1) ca f \\cdot u + g + s \\cdot u^{2} și calculează s.", "answer": "-104"}
@@ -246,8 +246,8 @@
 {"module": "train/polynomials__compose", "question": "Fie f(q) = 5*q. Fie g(k) = -90*k**2. Determinați f(g(r)).", "answer": "-450*r**2"}
 {"module": "train/polynomials__compose", "question": "Fie q(w) = -8*w. Fie n(x) = 0 \\cdot x - 8 \\cdot x + x + 5 \\cdot x. Calculează q(n(j)).", "answer": "16*j"}
 {"module": "train/polynomials__compose", "question": "Fie j(v) = v**2. Fie u(i) = 186 \\cdot i^{2} - 12 - 107 \\cdot i^{2} - 80 \\cdot i^{2}. Calculează u(j(l)).", "answer": "-l**4 - 12"}
-{"module": "train/polynomials__compose", "question": "Fie k(d) = 443 - 3759*d**2. Fie q(r) = -2*r. Determinați k(q(b)).  443 -", "answer": ""}
-{"module": "train/polynomials__compose", "question": "15036*b**2 Fie j(f) = -2091*f**2. Fie c(x) = 13*x. Determină c(j(g)).", "answer": "-27183*g**2"}
+{"module": "train/polynomials__compose", "question": "Fie k(d) = 443 - 3759*d**2. Fie q(r) = -2*r. Determinați k(q(b)).", "answer": "443 - 15036*b**2"}
+{"module": "train/polynomials__compose", "question": "Fie j(f) = -2091*f**2. Fie c(x) = 13*x. Determină c(j(g)).", "answer": "-27183*g**2"}
 {"module": "train/polynomials__evaluate", "question": "Fie b(l) = l**2 + 6*l - 1. Calculați b(-4).", "answer": "-9"}
 {"module": "train/polynomials__evaluate", "question": "Fie f(y) = 2*y**2 - 227*y + 2158. Calculează f(11).", "answer": "-97"}
 {"module": "train/polynomials__evaluate", "question": "Fie b(x) = -3*x**3 + 73*x**2 - 9*x + 89. Cât este b(24)?", "answer": "449"}
@@ -298,24 +298,24 @@
 {"module": "interpolate/algebra__linear_2d_composed", "question": "Fie p(x) = 195*x + 782. Fie u definit ca p(-4). Rezolvați ecuațiile 8 = -0 \\cdot a + 2 \\cdot a + u \\cdot j, j - 3 = -2 \\cdot a pentru a găsi valoarea lui a.", "answer": "-1"}
 {"module": "interpolate/algebra__linear_2d_composed", "question": "Fie z = -456 - -472. Rezolvă ecuațiile z = -g - 3 \\cdot a, -5 \\cdot g - a = -6 \\cdot g pentru a găsi valoarea lui g.", "answer": "-4"}
 {"module": "interpolate/algebra__linear_2d_composed", "question": "Fie 2 \\cdot h = -4 \\cdot h + 264. Fie l = -39 + h. Găsește valoarea lui m din ecuațiile -2 \\cdot m + 2 = 3 \\cdot m - 4 \\cdot n, -14 = -2 \\cdot m - l \\cdot n.", "answer": "2"}
-{"module": "interpolate/algebra__polynomial_roots", "question": "Factorizați 2*a**3 + 2312806*a**2 + 668637418400*a + 2005891440000.  2*(a", "answer": ""}
-{"module": "interpolate/algebra__polynomial_roots", "question": "+ 3)*(a + 578200)**2 Cât este w în 3491*w**3/12 + 17389*w**2/12 + 6817*w/6 - 22 = 0?  -4, -1,", "answer": ""}
-{"module": "interpolate/algebra__polynomial_roots", "question": "66/3491 Presupunem că u**3/2 + 7806*u**2 + 218274*u + 1527232 = 0. Calculați valoarea lui u.", "answer": "-15584, -14"}
+{"module": "interpolate/algebra__polynomial_roots", "question": "Factorizați 2*a**3 + 2312806*a**2 + 668637418400*a + 2005891440000.", "answer": "2*(a + 3)*(a + 578200)**2"}
+{"module": "interpolate/algebra__polynomial_roots", "question": "Cât este w în 3491*w**3/12 + 17389*w**2/12 + 6817*w/6 - 22 = 0?", "answer": "-4, -1, 66/3491"}
+{"module": "interpolate/algebra__polynomial_roots", "question": "Presupunem că u**3/2 + 7806*u**2 + 218274*u + 1527232 = 0. Calculați valoarea lui u.", "answer": "-15584, -14"}
 {"module": "interpolate/algebra__polynomial_roots", "question": "Găsiți valoarea lui t, dându-se -3*t**2/2 - 610131*t - 3660759/2 = 0.", "answer": "-406751, -3"}
-{"module": "interpolate/algebra__polynomial_roots", "question": "Factorizează 2*z**3/9 - 1604*z**2/3 - 195880*z - 150896656/9.  2*(z -", "answer": ""}
-{"module": "interpolate/algebra__polynomial_roots_composed", "question": "2738)*(z + 166)**2/9 Presupunem că -9/2 \\cdot a^{4} - 69/2 \\cdot a^{3} - 42 \\cdot a + 0 - 72 \\cdot a^{2} = 0. Calculați valoarea lui a.", "answer": "-14/3, -2, -1, 0"}
+{"module": "interpolate/algebra__polynomial_roots", "question": "Factorizează 2*z**3/9 - 1604*z**2/3 - 195880*z - 150896656/9.", "answer": "2*(z - 2738)*(z + 166)**2/9"}
+{"module": "interpolate/algebra__polynomial_roots_composed", "question": "Presupunem că -9/2 \\cdot a^{4} - 69/2 \\cdot a^{3} - 42 \\cdot a + 0 - 72 \\cdot a^{2} = 0. Calculați valoarea lui a.", "answer": "-14/3, -2, -1, 0"}
 {"module": "interpolate/algebra__polynomial_roots_composed", "question": "Factorizați -33 - 7 \\cdot f - 1/4 \\cdot f^{2}.", "answer": "-(f + 6)*(f + 22)/4"}
 {"module": "interpolate/algebra__polynomial_roots_composed", "question": "Fie t(l) prima derivată a expresiei \\( \\frac{5 \\cdot l^{4}}{4} - \\frac{10 \\cdot l^{3}}{3} - \\frac{55 \\cdot l^{2}}{2} + 60 \\cdot l + 866 \\). Factorizați t(q).", "answer": "5*(q - 4)*(q - 1)*(q + 3)"}
-{"module": "interpolate/algebra__polynomial_roots_composed", "question": "Cât este valoarea lui f în 0 + 414/13 \\cdot f - 2/13 \\cdot f^{2} = 0?  0,", "answer": ""}
-{"module": "interpolate/algebra__polynomial_roots_composed", "question": "207 Factorizează -2/9 \\cdot s^{3} - 26 - 14/9 \\cdot s^{2} + 46/3 \\cdot s.", "answer": "-2*(s - 3)**2*(s + 13)/9"}
+{"module": "interpolate/algebra__polynomial_roots_composed", "question": "Cât este valoarea lui f în 0 + 414/13 \\cdot f - 2/13 \\cdot f^{2} = 0?", "answer": "0, 207"}
+{"module": "interpolate/algebra__polynomial_roots_composed", "question": "Factorizează -2/9 \\cdot s^{3} - 26 - 14/9 \\cdot s^{2} + 46/3 \\cdot s.", "answer": "-2*(s - 3)**2*(s + 13)/9"}
 {"module": "interpolate/algebra__sequence_next_term", "question": "Care este următorul termen din -2000275, -4000541, -6000807, -8001073, -10001339, -12001605?", "answer": "-14001871"}
 {"module": "interpolate/algebra__sequence_next_term", "question": "Ce urmează în -1943075, -3886153, -5829231, -7772309, -9715387?", "answer": "-11658465"}
 {"module": "interpolate/algebra__sequence_next_term", "question": "Ce urmează în -5574, -3754, -722, 3522, 8978, 15646?", "answer": "23526"}
 {"module": "interpolate/algebra__sequence_next_term", "question": "Care este următorul termen din -812, -730, -608, -452, -268, -62?", "answer": "160"}
 {"module": "interpolate/algebra__sequence_next_term", "question": "Ce urmează în 2273995, 4547990, 6821985?", "answer": "9095980"}
-{"module": "interpolate/algebra__sequence_nth_term", "question": "Care este al x-lea termen din 9068, 36554, 82364, 146498?  9162*x**2 -", "answer": ""}
-{"module": "interpolate/algebra__sequence_nth_term", "question": "94 Care este al m-lea termen din -145, -640, -1177, -1756, -2377?  -21*m**2 -", "answer": ""}
-{"module": "interpolate/algebra__sequence_nth_term", "question": "432*m + 308 Care este al t-lea termen din 6441, 25294, 56561, 100242, 156337, 224846, 305769?", "answer": "6207*t**2 + 232*t + 2"}
+{"module": "interpolate/algebra__sequence_nth_term", "question": "Care este al x-lea termen din 9068, 36554, 82364, 146498?", "answer": "9162*x**2 - 94"}
+{"module": "interpolate/algebra__sequence_nth_term", "question": "Care este al m-lea termen din -145, -640, -1177, -1756, -2377?", "answer": "-21*m**2 - 432*m + 308"}
+{"module": "interpolate/algebra__sequence_nth_term", "question": "Care este al t-lea termen din 6441, 25294, 56561, 100242, 156337, 224846, 305769?", "answer": "6207*t**2 + 232*t + 2"}
 {"module": "interpolate/algebra__sequence_nth_term", "question": "Care este al p-lea termen din -6499, -10306, -14109, -17908, -21703, -25494?", "answer": "2*p**2 - 3813*p - 2688"}
 {"module": "interpolate/algebra__sequence_nth_term", "question": "Care este al f-lea termen din -19285, -19370, -19459, -19552, -19649, -19750, -19855?", "answer": "-2*f**2 - 79*f - 19204"}
 {"module": "interpolate/arithmetic__add_or_sub", "question": "Calculează -4 plus 3461991363", "answer": "3461991359"}
@@ -361,38 +361,38 @@
 {"module": "interpolate/arithmetic__simplify_surd", "question": "Simplifică \\frac{(-4 \\cdot 1 \\cdot \\sqrt\\{66\\} \\cdot -3 \\cdot 3)}{(\\frac{(\\frac{\\sqrt\\{336\\}}{(\\frac{\\sqrt\\{16\\}}{\\sqrt\\{2\\}})})}{(5 \\cdot \\sqrt\\{112\\})})}.", "answer": "720*sqrt(11)"}
 {"module": "interpolate/arithmetic__simplify_surd", "question": "Simplifică (2 \\cdot \\sqrt\\{832\\} \\cdot 2 \\cdot -2)^{2} + 0 + 5 + (\\sqrt\\{637\\} - 2 \\cdot \\sqrt\\{637\\}).", "answer": "53253 - 7*sqrt(13)"}
 {"module": "interpolate/arithmetic__simplify_surd", "question": "Simplificați 5 + \\frac{(\\sqrt\\{3200\\} \\cdot 1)}{(\\sqrt\\{490\\} \\cdot -2)} \\cdot -1 + 2.", "answer": "4*sqrt(5)/7 + 7"}
-{"module": "interpolate/arithmetic__simplify_surd", "question": "Simplificați 3 \\cdot -4 \\cdot ((0 + \\sqrt\\{325\\})^{2} \\cdot 3 \\cdot -6 + -5 \\cdot ((-4 + \\sqrt\\{325\\} \\cdot -1)^{2} + \\sqrt\\{325\\})).  2700*sqrt(13)", "answer": ""}
-{"module": "interpolate/arithmetic__simplify_surd", "question": "+ 90660 Simplificați -5 \\cdot (5 + (-6 \\cdot (5 + \\sqrt\\{325\\} \\cdot 2) \\cdot -6)^{2}) \\cdot 2.", "answer": "-17172050 - 1296000*sqrt(13)"}
+{"module": "interpolate/arithmetic__simplify_surd", "question": "Simplificați 3 \\cdot -4 \\cdot ((0 + \\sqrt\\{325\\})^{2} \\cdot 3 \\cdot -6 + -5 \\cdot ((-4 + \\sqrt\\{325\\} \\cdot -1)^{2} + \\sqrt\\{325\\})).", "answer": "2700*sqrt(13) + 90660"}
+{"module": "interpolate/arithmetic__simplify_surd", "question": "Simplificați -5 \\cdot (5 + (-6 \\cdot (5 + \\sqrt\\{325\\} \\cdot 2) \\cdot -6)^{2}) \\cdot 2.", "answer": "-17172050 - 1296000*sqrt(13)"}
 {"module": "interpolate/calculus__differentiate", "question": "Calculați prima derivată a expresiei \\( 2057827 - 11030273 \\cdot l^{2} \\) în raport cu l.", "answer": "\\( - 22060546 \\cdot l \\)"}
-{"module": "interpolate/calculus__differentiate", "question": "Găsiți a doua derivată a expresiei \\( - 556086 \\cdot l^{2} \\cdot q + 881 \\cdot l \\cdot q - l + 36 \\cdot q - 2 \\) în raport cu l.  \\( - 1112172 \\cdot q", "answer": ""}
-{"module": "interpolate/calculus__differentiate", "question": "\\) Găsește a treia derivată a expresiei \\( - 9898924 \\cdot y^{3} + 98420 \\cdot y^{2} + 18 \\) în raport cu y.", "answer": "\\( -59393544 \\)"}
-{"module": "interpolate/calculus__differentiate", "question": "Găsiți a doua derivată a expresiei \\( 8127555 \\cdot k^{2} \\cdot w^{2} - 2 \\cdot k^{2} + 7766087 \\cdot k \\cdot w \\) în raport cu w.  \\( 16255110 \\cdot", "answer": ""}
-{"module": "interpolate/calculus__differentiate", "question": "k^{2} \\) Calculați a treia derivată a expresiei \\( 5 \\cdot v^{4} + 1995654 \\cdot v^{3} - 1864408 \\cdot v^{2} + v - 1 \\).", "answer": "\\( 120 \\cdot v + 11973924 \\)"}
+{"module": "interpolate/calculus__differentiate", "question": "Găsiți a doua derivată a expresiei \\( - 556086 \\cdot l^{2} \\cdot q + 881 \\cdot l \\cdot q - l + 36 \\cdot q - 2 \\) în raport cu l.", "answer": "\\( - 1112172 \\cdot q \\)"}
+{"module": "interpolate/calculus__differentiate", "question": "Găsește a treia derivată a expresiei \\( - 9898924 \\cdot y^{3} + 98420 \\cdot y^{2} + 18 \\) în raport cu y.", "answer": "\\( -59393544 \\)"}
+{"module": "interpolate/calculus__differentiate", "question": "Găsiți a doua derivată a expresiei \\( 8127555 \\cdot k^{2} \\cdot w^{2} - 2 \\cdot k^{2} + 7766087 \\cdot k \\cdot w \\) în raport cu w.", "answer": "\\( 16255110 \\cdot k^{2} \\)"}
+{"module": "interpolate/calculus__differentiate", "question": "Calculați a treia derivată a expresiei \\( 5 \\cdot v^{4} + 1995654 \\cdot v^{3} - 1864408 \\cdot v^{2} + v - 1 \\).", "answer": "\\( 120 \\cdot v + 11973924 \\)"}
 {"module": "interpolate/calculus__differentiate_composed", "question": "Care este derivata expresiei \\( 1883 \\cdot w^{3} + 693 - 842 + 788 + 926 - 331 \\cdot w^{3} \\) în raport cu w?", "answer": "\\( 4656 \\cdot w^{2} \\)"}
 {"module": "interpolate/calculus__differentiate_composed", "question": "Fie m(f) = 1132*f + 1008. Fie p(y) = 281*y + 252. Fie g(x) = 6*m(x) - 22*p(x). Care este prima derivată a expresiei \\( g{\\left(j \\right)} \\) în raport cu j?", "answer": "\\( 610 \\)"}
 {"module": "interpolate/calculus__differentiate_composed", "question": "Calculați a doua derivată a expresiei \\( -820 \\cdot n - 603 \\cdot n^{3} + 461 \\cdot n - 1179 \\cdot n \\) în raport cu n.", "answer": "\\( - 3618 \\cdot n \\)"}
-{"module": "interpolate/calculus__differentiate_composed", "question": "Fie t(z) prima derivată a expresiei \\( \\frac{147 \\cdot z^{5}}{5} + 707 \\cdot z + 765 \\). Derivează expresia \\( t{\\left(k \\right)} \\) în raport cu k.  \\(", "answer": ""}
-{"module": "interpolate/calculus__differentiate_composed", "question": "588 \\cdot k^{3} \\) Care este a doua derivată a expresiei \\( 4113 + 2 \\cdot v + 4119 - 8231 - 1356 \\cdot v^{5} \\) în raport cu v?", "answer": "\\( - 27120 \\cdot v^{3} \\)"}
+{"module": "interpolate/calculus__differentiate_composed", "question": "Fie t(z) prima derivată a expresiei \\( \\frac{147 \\cdot z^{5}}{5} + 707 \\cdot z + 765 \\). Derivează expresia \\( t{\\left(k \\right)} \\) în raport cu k.", "answer": "\\( 588 \\cdot k^{3} \\)"}
+{"module": "interpolate/calculus__differentiate_composed", "question": "Care este a doua derivată a expresiei \\( 4113 + 2 \\cdot v + 4119 - 8231 - 1356 \\cdot v^{5} \\) în raport cu v?", "answer": "\\( - 27120 \\cdot v^{3} \\)"}
 {"module": "interpolate/comparison__closest", "question": "Care este cea mai apropiată valoare față de 2 dintre numerele -27/4, 0, -0.5, -89?", "answer": "0"}
 {"module": "interpolate/comparison__closest", "question": "Care este cea mai apropiată valoare față de 2/9 dintre numerele 2/3, -1, 2/9, -34331?", "answer": "2/9"}
 {"module": "interpolate/comparison__closest", "question": "Care este cea mai apropiată valoare față de -1 dintre numerele 5, -87/13, -5, -25?", "answer": "-5"}
-{"module": "interpolate/comparison__closest", "question": "Care este cea mai apropiată valoare față de 0?  (a) -12954  (b) -20  (c) -3/7 (d) 0.5", "answer": "c"}
-{"module": "interpolate/comparison__closest", "question": "Care este cea mai apropiată valoare față de 1?  (a) 0.03  (b) 5.93  (c) -3  (d) 0.1", "answer": "d"}
+{"module": "interpolate/comparison__closest", "question": "Care este cea mai apropiată valoare față de 0? (a) -12954 (b) -20 (c) -3/7 (d) 0.5", "answer": "c"}
+{"module": "interpolate/comparison__closest", "question": "Care este cea mai apropiată valoare față de 1? (a) 0.03 (b) 5.93 (c) -3 (d) 0.1", "answer": "d"}
 {"module": "interpolate/comparison__closest_composed", "question": "Fie t definit ca fiind (\\frac{320}{156} + -2) \\cdot 9. Fie n = -733/4 - -184. Care este cea mai apropiată valoare față de -0.2 dintre numerele -3, t, n?", "answer": "t"}
 {"module": "interpolate/comparison__closest_composed", "question": "Fie p = 0.3496 + 0.0504. Care este cea mai apropiată valoare față de 0 dintre numerele -29/4, -0.5, p, -2/13?", "answer": "-2/13"}
-{"module": "interpolate/comparison__closest_composed", "question": "Fie j = 2.6 + -1.6. Fie f = 1323 - 1323. Care este cea mai apropiată valoare față de f?  (a) -0.6  (b) -0.2  (c) j", "answer": "b"}
-{"module": "interpolate/comparison__closest_composed", "question": "Fie s = 0.312 - 3.312. Care este cea mai apropiată valoare față de s?  (a) 294 (b) 0.2  (c) 5", "answer": "b"}
-{"module": "interpolate/comparison__closest_composed", "question": "Fie y = -220.2 - -220.3. Care este cea mai apropiată valoare față de y?  (a) 2 (b) 1  (c) -0.34", "answer": "c"}
+{"module": "interpolate/comparison__closest_composed", "question": "Fie j = 2.6 + -1.6. Fie f = 1323 - 1323. Care este cea mai apropiată valoare față de f? (a) -0.6 (b) -0.2 (c) j", "answer": "b"}
+{"module": "interpolate/comparison__closest_composed", "question": "Fie s = 0.312 - 3.312. Care este cea mai apropiată valoare față de s? (a) 294 (b) 0.2 (c) 5", "answer": "b"}
+{"module": "interpolate/comparison__closest_composed", "question": "Fie y = -220.2 - -220.3. Care este cea mai apropiată valoare față de y? (a) 2 (b) 1 (c) -0.34", "answer": "c"}
 {"module": "interpolate/comparison__kth_biggest", "question": "Care este al treilea cel mai mare număr dintre numerele 0.5, -6, 1677, 4/7, -1.9?", "answer": "0.5"}
 {"module": "interpolate/comparison__kth_biggest", "question": "Care este al doilea cel mai mare număr dintre numerele 0.3, -1/2, -338, 0.0507?", "answer": "0.0507"}
 {"module": "interpolate/comparison__kth_biggest", "question": "Care este cel mai mic număr dintre numerele -1/5, 0, 0.9, -9378, 0.3?", "answer": "-9378"}
 {"module": "interpolate/comparison__kth_biggest", "question": "Care este al doilea cel mai mare număr dintre numerele 3/5, 2, 0.5, 2/2415, -3/2, -3, 0.02?", "answer": "3/5"}
-{"module": "interpolate/comparison__kth_biggest", "question": "Care este al patrulea cel mai mare număr?  (a) 0.06  (b) -74/397  (c) 2  (d) 2/3", "answer": "b"}
+{"module": "interpolate/comparison__kth_biggest", "question": "Care este al patrulea cel mai mare număr? (a) 0.06 (b) -74/397 (c) 2 (d) 2/3", "answer": "b"}
 {"module": "interpolate/comparison__kth_biggest_composed", "question": "Fie j = -1710 - -1713. Fie l = 24.56 + -25. Care este al treilea cel mai mare număr dintre numerele j, l, -0.5?", "answer": "-0.5"}
-{"module": "interpolate/comparison__kth_biggest_composed", "question": "Fie o = -1725 + 1725.65. Care este cel mai mare număr?  (a) 3  (b) 1/5  (c) -5 (d) o", "answer": "a"}
-{"module": "interpolate/comparison__kth_biggest_composed", "question": "Fie -129 \\cdot m - 55 \\cdot m + 32 \\cdot m = 12 \\cdot m. Care este al cincilea cel mai mare număr?  (a) 30  (b) m  (c) -3  (d) 1/4  (e) 0.3", "answer": "c"}
+{"module": "interpolate/comparison__kth_biggest_composed", "question": "Fie o = -1725 + 1725.65. Care este cel mai mare număr? (a) 3 (b) 1/5 (c) -5 (d) o", "answer": "a"}
+{"module": "interpolate/comparison__kth_biggest_composed", "question": "Fie -129 \\cdot m - 55 \\cdot m + 32 \\cdot m = 12 \\cdot m. Care este al cincilea cel mai mare număr? (a) 30 (b) m (c) -3 (d) 1/4 (e) 0.3", "answer": "c"}
 {"module": "interpolate/comparison__kth_biggest_composed", "question": "Fie n = 1272305413/312 + -4077907. Fie i = 66/13 + n. Care este al doilea cel mai mic număr dintre numerele i, -4, -0.4?", "answer": "-0.4"}
-{"module": "interpolate/comparison__kth_biggest_composed", "question": "Fie z definit ca fiind 1 - \\frac{(-35)}{(-26)} - (\\frac{(-75)}{50} - -1). Care este al treilea cel mai mic număr?  (a) 1  (b) -0.047  (c) z  (d) 6  (e) 4", "answer": "a"}
+{"module": "interpolate/comparison__kth_biggest_composed", "question": "Fie z definit ca fiind 1 - \\frac{(-35)}{(-26)} - (\\frac{(-75)}{50} - -1). Care este al treilea cel mai mic număr? (a) 1 (b) -0.047 (c) z (d) 6 (e) 4", "answer": "a"}
 {"module": "interpolate/comparison__pair", "question": "Este -3784629 \\le -3784627?", "answer": "True"}
 {"module": "interpolate/comparison__pair", "question": "Ce număr este mai mic: -5277518 sau -5277516?", "answer": "-5277518"}
 {"module": "interpolate/comparison__pair", "question": "Este -4753 \\gt -3421?", "answer": "False"}
@@ -403,12 +403,12 @@
 {"module": "interpolate/comparison__pair_composed", "question": "Fie a definit ca fiind -25 \\cdot (-12 + \\frac{488}{40}). Este a egal cu -149/24?", "answer": "False"}
 {"module": "interpolate/comparison__pair_composed", "question": "Fie k(a) = a**2 - 8*a - 1. Fie g definit ca k(8). Fie b definit ca fiind \\frac{(\\frac{(-1015)}{252})}{29} \\cdot 16. Au numerele g și b valori inegale?", "answer": "True"}
 {"module": "interpolate/comparison__pair_composed", "question": "Fie i definit ca fiind \\frac{(-24)}{21} - \\frac{9450}{(-7154)}. Au numerele -1 și i valori inegale?", "answer": "True"}
-{"module": "interpolate/comparison__sort", "question": "Puneți numerele 50, 10, 4, -2, -4, -302 în ordine crescătoare.  -302, -4,", "answer": ""}
-{"module": "interpolate/comparison__sort", "question": "-2, 4, 10, 50 Sortați numerele 3907, -5, 7, -45 în ordine descrescătoare.  3907, 7, -5,", "answer": ""}
-{"module": "interpolate/comparison__sort", "question": "-45 Pune numerele -65, -1839, 3 în ordine descrescătoare.", "answer": "3, -65, -1839"}
+{"module": "interpolate/comparison__sort", "question": "Puneți numerele 50, 10, 4, -2, -4, -302 în ordine crescătoare.", "answer": "-302, -4, -2, 4, 10, 50"}
+{"module": "interpolate/comparison__sort", "question": "Sortați numerele 3907, -5, 7, -45 în ordine descrescătoare.", "answer": "3907, 7, -5, -45"}
+{"module": "interpolate/comparison__sort", "question": "Pune numerele -65, -1839, 3 în ordine descrescătoare.", "answer": "3, -65, -1839"}
 {"module": "interpolate/comparison__sort", "question": "Sortați numerele -3, 585, 47.", "answer": "-3, 47, 585"}
-{"module": "interpolate/comparison__sort", "question": "Puneți 1, 0.4, 3672, 0.5, 17, -3 în ordine crescătoare.  -3, 0.4, 0.5, 1,", "answer": ""}
-{"module": "interpolate/comparison__sort_composed", "question": "17, 3672 Fie m = 31.15 + -31.05. Sortați numerele 0.03, 0.2, 30, m în ordine descrescătoare.", "answer": "30, 0.2, m, 0.03"}
+{"module": "interpolate/comparison__sort", "question": "Puneți 1, 0.4, 3672, 0.5, 17, -3 în ordine crescătoare.", "answer": "-3, 0.4, 0.5, 1, 17, 3672"}
+{"module": "interpolate/comparison__sort_composed", "question": "Fie m = 31.15 + -31.05. Sortați numerele 0.03, 0.2, 30, m în ordine descrescătoare.", "answer": "30, 0.2, m, 0.03"}
 {"module": "interpolate/comparison__sort_composed", "question": "Fie n = -0.888 - 0.112. Fie s = -1.41 - -0.21. Fie m = 1.5 + s. Sortează numerele -3, n, -4, m în ordine crescătoare.", "answer": "-4, -3, n, m"}
 {"module": "interpolate/comparison__sort_composed", "question": "Fie c definit ca fiind \\frac{(\\frac{(-3)}{(-1)})}{(\\frac{1}{(-1)})}. Fie a = 7 + c. Fie g = -47 + 48. Pune numerele g, -1, a în ordine descrescătoare.", "answer": "a, g, -1"}
 {"module": "interpolate/comparison__sort_composed", "question": "Fie u = -352 - -519. Fie s = 163 - u. Fie r definit ca fiind (-2 - \\frac{14}{(-12)}) + 1. Sortați numerele r, s, 3 în ordine descrescătoare.", "answer": "3, r, s"}
@@ -484,9 +484,9 @@
 {"module": "interpolate/numbers__list_prime_factors", "question": "Enumerați factorii primi ai numarului 32136121.", "answer": "32136121"}
 {"module": "interpolate/numbers__list_prime_factors", "question": "Care sunt factorii primi ai numarului 63744700?", "answer": "2, 5, 637447"}
 {"module": "interpolate/numbers__list_prime_factors_composed", "question": "Fie l(t) = 131*t**2 + 11*t + 36. Enumeră factorii primi ai numarului l(7).", "answer": "2, 23, 71"}
-{"module": "interpolate/numbers__list_prime_factors_composed", "question": "Fie m definit ca fiind 0 - (-14 + \\frac{8}{(\\frac{10}{5})}). Enumeră factorii primi ai numarului 4 + \\frac{(\\frac{6}{m})}{(\\frac{11}{7755})}.  7,", "answer": ""}
-{"module": "interpolate/numbers__list_prime_factors_composed", "question": "61 Fie g = 12783 - 5278. Care sunt factorii primi ai numarului g?  5, 19,", "answer": ""}
-{"module": "interpolate/numbers__list_prime_factors_composed", "question": "79 Fie p(i) = 2*i**3 + 3*i**2 - 107*i + 41. Care sunt factorii primi ai numarului p(13)?", "answer": "53, 67"}
+{"module": "interpolate/numbers__list_prime_factors_composed", "question": "Fie m definit ca fiind 0 - (-14 + \\frac{8}{(\\frac{10}{5})}). Enumeră factorii primi ai numarului 4 + \\frac{(\\frac{6}{m})}{(\\frac{11}{7755})}.", "answer": "7, 61"}
+{"module": "interpolate/numbers__list_prime_factors_composed", "question": "Fie g = 12783 - 5278. Care sunt factorii primi ai numarului g?", "answer": "5, 19, 79"}
+{"module": "interpolate/numbers__list_prime_factors_composed", "question": "Fie p(i) = 2*i**3 + 3*i**2 - 107*i + 41. Care sunt factorii primi ai numarului p(13)?", "answer": "53, 67"}
 {"module": "interpolate/numbers__list_prime_factors_composed", "question": "Fie -2 \\cdot d + 5 \\cdot i + 1797 = 0, 0 = 27 \\cdot d - 25 \\cdot d + 3 \\cdot i - 1789. Enumeră factorii primi ai numarului d.", "answer": "2, 7"}
 {"module": "interpolate/numbers__place_value", "question": "Care este cifra zecilor de mii a numărului 20926113?", "answer": "2"}
 {"module": "interpolate/numbers__place_value", "question": "Care este cifra zecilor de mii a numărului 14458469?", "answer": "5"}
@@ -525,8 +525,8 @@
 {"module": "interpolate/polynomials__collect", "question": "Simplificați termenii in expresia 3 \\cdot f^{2} + 6 \\cdot f^{2} + 460 - 120 - 75 \\cdot f^{2}.", "answer": "340 - 66*f**2"}
 {"module": "interpolate/polynomials__compose", "question": "Fie -86 = -4 \\cdot c + 182. Fie l(i) = -c - 2 \\cdot i - 74 + 141. Fie h(j) = -13*j**2. Determină h(l(s)).", "answer": "-52*s**2"}
 {"module": "interpolate/polynomials__compose", "question": "Fie t(s) = -2*s**2. Fie o(y) = 1906 \\cdot y - 12676517 + 12676517. Determinați t(o(j)).", "answer": "-7265672*j**2"}
-{"module": "interpolate/polynomials__compose", "question": "Fie s(f) = -50*f**2. Fie c(y) = -2*y - 57723. Determină c(s(r)).  100*r**2", "answer": ""}
-{"module": "interpolate/polynomials__compose", "question": "- 57723 Fie v(m) = -208*m. Fie a(l) = 19*l. Fie c = -23 + 55. Fie n(w) = c*a(w) + 3*v(w). Fie z(p) = -2*p**2. Determinați z(n(k)).", "answer": "-512*k**2"}
+{"module": "interpolate/polynomials__compose", "question": "Fie s(f) = -50*f**2. Fie c(y) = -2*y - 57723. Determină c(s(r)).", "answer": "100*r**2 - 57723"}
+{"module": "interpolate/polynomials__compose", "question": "Fie v(m) = -208*m. Fie a(l) = 19*l. Fie c = -23 + 55. Fie n(w) = c*a(w) + 3*v(w). Fie z(p) = -2*p**2. Determinați z(n(k)).", "answer": "-512*k**2"}
 {"module": "interpolate/polynomials__compose", "question": "Fie j(l) = -36888*l**2 - 954*l + 477. Fie c(h) = 155*h**2 + 4*h - 2. Fie m(b) = 477*c(b) + 2*j(b). Fie n(p) = -p**2. Determinați m(n(a)).", "answer": "159*a**4"}
 {"module": "interpolate/polynomials__evaluate", "question": "Fie j(m) = -m**3 + 25*m**2 - 661*m + 12123. Determină j(21).", "answer": "6"}
 {"module": "interpolate/polynomials__evaluate", "question": "Fie p(f) = 22303*f - 22327. Calculează p(1).", "answer": "-24"}
@@ -539,8 +539,8 @@
 {"module": "interpolate/polynomials__evaluate_composed", "question": "Fie d(a) = 183 \\cdot a + 181 \\cdot a - 546 \\cdot a + a^{2} + 2 + 186 \\cdot a. Fie l = -11 + 7. Determină d(l).", "answer": "2"}
 {"module": "interpolate/polynomials__evaluate_composed", "question": "Fie y definit ca fiind \\frac{(-18 - -17)}{(-1 \\cdot \\frac{3}{33})}. Fie s(w) = 3*w - 20. Determinați s(y).", "answer": "13"}
 {"module": "interpolate/polynomials__expand", "question": "Desfaceți parantezele și simplificați expresia -4 \\cdot w + 5 \\cdot w - 2 \\cdot w + (-113 - 320 \\cdot w + 61 + 51) \\cdot (-3 + 1 + 1).", "answer": "319*w + 1"}
-{"module": "interpolate/polynomials__expand", "question": "Simplificați expresia -38 + 3 \\cdot w - 2 \\cdot w^{2} + 39 + 18 \\cdot w + (2 + 6 + 61) \\cdot (-3 \\cdot w^{2} + 0 \\cdot w^{2} + 5 \\cdot w^{2}).  136*w**2", "answer": ""}
-{"module": "interpolate/polynomials__expand", "question": "+ 21*w + 1 Simplificați expresia (367 - 160 + 522) \\cdot (o - o - o + (3 \\cdot o + o - 2 \\cdot o) \\cdot (1 + 4 - 3)).", "answer": "2187*o"}
+{"module": "interpolate/polynomials__expand", "question": "Simplificați expresia -38 + 3 \\cdot w - 2 \\cdot w^{2} + 39 + 18 \\cdot w + (2 + 6 + 61) \\cdot (-3 \\cdot w^{2} + 0 \\cdot w^{2} + 5 \\cdot w^{2}).", "answer": "136*w**2 + 21*w + 1"}
+{"module": "interpolate/polynomials__expand", "question": "Simplificați expresia (367 - 160 + 522) \\cdot (o - o - o + (3 \\cdot o + o - 2 \\cdot o) \\cdot (1 + 4 - 3)).", "answer": "2187*o"}
 {"module": "interpolate/polynomials__expand", "question": "Desfaceți parantezele și simplificați expresia (-2 \\cdot q - 4 \\cdot q + 5 \\cdot q) \\cdot (115 - 1459 - 307) + 2 \\cdot q + 0 \\cdot q - 5 \\cdot q.", "answer": "1648*q"}
 {"module": "interpolate/polynomials__expand", "question": "Simplificați expresia (5 \\cdot w^{2} + 42 \\cdot w^{2} - 13 \\cdot w^{2}) \\cdot (0 + w^{2} + 0) \\cdot (6 - 6 + 3 \\cdot w).", "answer": "102*w**5"}
 {"module": "interpolate/polynomials__simplify_power", "question": "Simplificați expresia ((j^{(-42)} \\cdot \\frac{j^{(2/9)}}{j^{(4/5)}})^{(2/15)})^{(2/19)}, presupunând că variabila j este pozitivă.", "answer": "j**(-7664/12825)"}
@@ -559,11 +559,11 @@
 {"module": "interpolate/probability__swr_p_sequence", "question": "Patru litere sunt extrase fără înlocuire din uuccddcuddduuv. Care este probabilitatea secvenței dvuu?", "answer": "25/6006"}
 {"module": "interpolate/probability__swr_p_sequence", "question": "Două litere sunt alese fără înlocuire din pplypyvgk. Calculați probabilitatea secvenței kp.", "answer": "1/24"}
 {"module": "extrapolate/algebra__polynomial_roots_big", "question": "Rezolvați ecuația d**2 - 342473*d - 19216539978 = 0.", "answer": "-49078, 391551"}
-{"module": "extrapolate/algebra__polynomial_roots_big", "question": "Fie -2*t**2 + 945566932*t + 20802473472 = 0. Află valoarea lui t.  -22,", "answer": ""}
-{"module": "extrapolate/algebra__polynomial_roots_big", "question": "472783488 Factorizează -t**3 + 364674*t**2 - 19130974380*t + 272724857717400.  -(t -", "answer": ""}
-{"module": "extrapolate/algebra__polynomial_roots_big", "question": "304854)*(t - 29910)**2 Presupunem că 2*z**2/5 + 17104336*z/5 + 51312918 = 0. Găsiți valoarea lui z.", "answer": "-8552153, -15"}
-{"module": "extrapolate/algebra__polynomial_roots_big", "question": "Rezolvați ecuația -2*g**2/13 + 1274674*g/13 - 137641464/13 = 0.  108,", "answer": ""}
-{"module": "extrapolate/arithmetic__add_or_sub_big", "question": "637229 Calculați 161393569.8 + 7458508", "answer": "168852077.8"}
+{"module": "extrapolate/algebra__polynomial_roots_big", "question": "Fie -2*t**2 + 945566932*t + 20802473472 = 0. Află valoarea lui t.", "answer": "-22, 472783488"}
+{"module": "extrapolate/algebra__polynomial_roots_big", "question": "Factorizează -t**3 + 364674*t**2 - 19130974380*t + 272724857717400.", "answer": "-(t - 304854)*(t - 29910)**2"}
+{"module": "extrapolate/algebra__polynomial_roots_big", "question": "Presupunem că 2*z**2/5 + 17104336*z/5 + 51312918 = 0. Găsiți valoarea lui z.", "answer": "-8552153, -15"}
+{"module": "extrapolate/algebra__polynomial_roots_big", "question": "Rezolvați ecuația -2*g**2/13 + 1274674*g/13 - 137641464/13 = 0.", "answer": "108, 637229"}
+{"module": "extrapolate/arithmetic__add_or_sub_big", "question": "Calculați 161393569.8 + 7458508", "answer": "168852077.8"}
 {"module": "extrapolate/arithmetic__add_or_sub_big", "question": "Adunați -276532139211958 și -29.068.", "answer": "-276532139211987.068"}
 {"module": "extrapolate/arithmetic__add_or_sub_big", "question": "-374285657727 plus -397.489", "answer": "-374285658124.489"}
 {"module": "extrapolate/arithmetic__add_or_sub_big", "question": "Care este numărul cu 493328.77607 mai mare decât 1016102?", "answer": "1509430.77607"}
@@ -594,19 +594,19 @@
 {"module": "extrapolate/arithmetic__mul_div_multiple_longer", "question": "Evaluează expresia \\frac{(-3)}{(\\frac{12}{18} \\cdot -6)} \\cdot \\frac{(\\frac{1}{(\\frac{(-18)}{(-1392)})})}{(\\frac{214}{321})} \\cdot \\frac{(-2)}{2}.", "answer": "-87"}
 {"module": "extrapolate/arithmetic__mul_div_multiple_longer", "question": "Evaluați expresia \\frac{(\\frac{(\\frac{(-3)}{4})}{(\\frac{(\\frac{(- 882)}{112})}{(-7)})})}{(\\frac{18}{2538} \\cdot 3 \\cdot \\frac{(-2)}{(-6)} \\cdot -1)}.", "answer": "94"}
 {"module": "extrapolate/comparison__closest_more", "question": "Care este cea mai apropiată valoare față de 11 dintre numerele 4, 0.2, -5, 1, -4, 12004868, 2/9?", "answer": "4"}
-{"module": "extrapolate/comparison__closest_more", "question": "Care este cea mai apropiată valoare față de 0.1?  (a) -345  (b) 1/3  (c) 16 (d) 1/2  (e) 2/9  (f) -0.1  (g) 3774", "answer": "e"}
+{"module": "extrapolate/comparison__closest_more", "question": "Care este cea mai apropiată valoare față de 0.1? (a) -345 (b) 1/3 (c) 16 (d) 1/2 (e) 2/9 (f) -0.1 (g) 3774", "answer": "e"}
 {"module": "extrapolate/comparison__closest_more", "question": "Care este cea mai apropiată valoare față de -1 dintre numerele 2419, -5, -0.049, -599, -3/2, 2/9, 5?", "answer": "-3/2"}
-{"module": "extrapolate/comparison__closest_more", "question": "Care este cea mai apropiată valoare față de -1/2?  (a) 0.1  (b) -0.08  (c) 0.03 (d) -1/3  (e) 1/8  (f) 308  (g) 1/6", "answer": "d"}
-{"module": "extrapolate/comparison__closest_more", "question": "Care este cea mai apropiată valoare față de 1?  (a) 6  (b) 1  (c) -0.1  (d) 0.04  (e) 13755/22  (f) -2/3  (g) -5  (h) 0.4", "answer": "b"}
-{"module": "extrapolate/comparison__kth_biggest_more", "question": "Care este al patrulea cel mai mic număr?  (a) 0.4  (b) -1.0921  (c) -0.11  (d) -1  (e) 2/23  (f) 3/2  (g) 0.017  (h) 1/2  (i) 0.26", "answer": "g"}
+{"module": "extrapolate/comparison__closest_more", "question": "Care este cea mai apropiată valoare față de -1/2? (a) 0.1 (b) -0.08 (c) 0.03 (d) -1/3 (e) 1/8 (f) 308 (g) 1/6", "answer": "d"}
+{"module": "extrapolate/comparison__closest_more", "question": "Care este cea mai apropiată valoare față de 1? (a) 6 (b) 1 (c) -0.1 (d) 0.04 (e) 13755/22 (f) -2/3 (g) -5 (h) 0.4", "answer": "b"}
+{"module": "extrapolate/comparison__kth_biggest_more", "question": "Care este al patrulea cel mai mic număr? (a) 0.4 (b) -1.0921 (c) -0.11 (d) -1 (e) 2/23 (f) 3/2 (g) 0.017 (h) 1/2 (i) 0.26", "answer": "g"}
 {"module": "extrapolate/comparison__kth_biggest_more", "question": "Care este al treilea cel mai mic număr dintre numerele 26053, -4, -0.039, -0.4, 1/5, 5, -0.1, 2/3, 2, 7?", "answer": "-0.1"}
 {"module": "extrapolate/comparison__kth_biggest_more", "question": "Care este al doilea cel mai mare număr dintre numerele 4/6189, 0, 3, 0.4, -3, 13/5, -33, 0.5, -1/4, -0.3?", "answer": "13/5"}
-{"module": "extrapolate/comparison__kth_biggest_more", "question": "Care este al patrulea cel mai mare număr?  (a) -5  (b) 4  (c) -1.51  (d) 5  (e) 5/4  (f) 0.3  (g) 0.4  (h) 2  (i) -0.4  (j) -16", "answer": "e"}
-{"module": "extrapolate/comparison__kth_biggest_more", "question": "Care este al optulea cel mai mare număr?  (a) 3  (b) -0.1  (c) -2/5  (d) 6  (e) 1.3  (f) -1/27  (g) -2  (h) 2  (i) -5  (j) -0.2", "answer": "c"}
+{"module": "extrapolate/comparison__kth_biggest_more", "question": "Care este al patrulea cel mai mare număr? (a) -5 (b) 4 (c) -1.51 (d) 5 (e) 5/4 (f) 0.3 (g) 0.4 (h) 2 (i) -0.4 (j) -16", "answer": "e"}
+{"module": "extrapolate/comparison__kth_biggest_more", "question": "Care este al optulea cel mai mare număr? (a) 3 (b) -0.1 (c) -2/5 (d) 6 (e) 1.3 (f) -1/27 (g) -2 (h) 2 (i) -5 (j) -0.2", "answer": "c"}
 {"module": "extrapolate/comparison__sort_more", "question": "Sortează numerele 47, 3, -2, 79, -4, 7, -5, 5, 6 în ordine descrescătoare.", "answer": "79, 47, 7, 6, 5, 3, -2, -4, -5"}
 {"module": "extrapolate/comparison__sort_more", "question": "Puneți numerele 2, 4, 3, 5, -1, 1, 7, 3718, 26 în ordine descrescătoare.", "answer": "3718, 26, 7, 5, 4, 3, 2, 1, -1"}
-{"module": "extrapolate/comparison__sort_more", "question": "Sortează 1, 48, 3, 2, -2, 6, 174, 0, -3.  -3, -2, 0, 1, 2, 3, 6, 48,", "answer": ""}
-{"module": "extrapolate/comparison__sort_more", "question": "174 Sortează numerele 6, 4, 0, 47, -36, 43, 1, 5, 3 în ordine descrescătoare.", "answer": "47, 43, 6, 5, 4, 3, 1, 0, -36"}
+{"module": "extrapolate/comparison__sort_more", "question": "Sortează 1, 48, 3, 2, -2, 6, 174, 0, -3.", "answer": "-3, -2, 0, 1, 2, 3, 6, 48, 174"}
+{"module": "extrapolate/comparison__sort_more", "question": "Sortează numerele 6, 4, 0, 47, -36, 43, 1, 5, 3 în ordine descrescătoare.", "answer": "47, 43, 6, 5, 4, 3, 1, 0, -36"}
 {"module": "extrapolate/comparison__sort_more", "question": "Puneți numerele 57, 4, 2, 1, 13, -2, -3, 3, 46 în ordine descrescătoare.", "answer": "57, 46, 13, 4, 3, 2, 1, -2, -3"}
 {"module": "extrapolate/measurement__conversion", "question": "Cât este 73793.0032 micrometri în kilometri?", "answer": "0.0000737930032"}
 {"module": "extrapolate/measurement__conversion", "question": "Convertiți 56.7225906 ore în microsecunde.", "answer": "204201326160"}
