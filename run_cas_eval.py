@@ -4,7 +4,8 @@ import sympy as sp
 
 URL = os.environ.get("VERITAS_URL", "http://127.0.0.1:7860/api/verify")
 x = sp.Symbol('x')
-NS = {"Interval": sp.Interval, "Union": sp.Union, "oo": sp.oo,
+NS = {"x": sp.Symbol("x"), "y": sp.Symbol("y"),
+      "Interval": sp.Interval, "Union": sp.Union, "oo": sp.oo,
       "Interval.open": sp.Interval.open, "FiniteSet": sp.FiniteSet,
       "I": sp.I, "pi": sp.pi, "E": sp.E, "sqrt": sp.sqrt}
 
@@ -112,15 +113,90 @@ def correct(row, right):
             return False
     if m == "dict":
         try:
-            g = right if isinstance(right, dict) else eval(_clean(rs))
-            w = eval(ans)
-            return all(symeq(str(g[k]), str(v)) for k, v in w.items())
+            import ast as _ast
+            if isinstance(right, dict):
+                g = right
+            else:
+                try:
+                    g = _ast.literal_eval(rs)
+                except Exception:
+                    g = eval(_clean(rs), dict(NS))
+            w = eval(str(ans), dict(NS))
+            return all(k in g and symeq(str(g[k]), str(v))
+                       for k, v in w.items())
         except Exception:
             return False
     if m == "lstnum":
         try:
             g = [float(sp.N(parse_s(str(v)))) for v in eval(_clean(rs))]
             return g == [float(v) for v in eval(ans)]
+        except Exception:
+            return False
+    if m == "exact":
+        return str(right).strip() == str(ans).strip()
+    if m == "matrix":
+        try:
+            g = eval(_clean(rs), {"Matrix": sp.Matrix})
+            w = eval(str(ans), {"Matrix": sp.Matrix})
+            return sp.Matrix(g) == sp.Matrix(w)
+        except Exception:
+            return str(rs) == str(ans)
+    if m == "setexpr":
+        try:
+            import ast as _ast
+            if isinstance(right, dict):
+                g = right
+            else:
+                try:
+                    g = _ast.literal_eval(rs)
+                except Exception:
+                    g = eval(rs, dict(NS))
+            if isinstance(g, dict):
+                g = g.get("radacini_0_2pi") or g.get("radacini") \
+                    or list(g.values())[0]
+            if isinstance(g, str):
+                g = eval(g, dict(NS))
+            if not isinstance(g, (list, tuple, set)):
+                g = [g]
+            got = sorted(float(sp.N(parse_s(str(v)))) for v in g)
+            w = eval(str(ans), dict(NS))
+            if not isinstance(w, (list, tuple, set)):
+                w = [w]
+            return got == sorted(
+                float(sp.N(parse_s(str(v)))) for v in w)
+        except Exception:
+            return False
+    if m == "puncte":
+        try:
+            import ast as _ast
+            g = right if isinstance(right, dict) \
+                else _ast.literal_eval(rs)
+            pts = g.get("puncte", []) if isinstance(g, dict) else []
+            got = sorted(float(sp.N(parse_s(str(v)))) for v in pts)
+            return got == sorted(float(v) for v in eval(str(ans)))
+        except Exception:
+            return False
+    if m == "asimp":
+        try:
+            import ast as _ast
+            g = right if isinstance(right, dict) \
+                else _ast.literal_eval(rs)
+            w = eval(str(ans), dict(NS))
+            if not isinstance(g, dict):
+                return False
+            for k, v in w.items():
+                gv = g.get(k)
+                if gv is None:
+                    return False
+                if k == "verticale":
+                    got = sorted(float(sp.N(parse_s(str(t))))
+                                 for t in gv)
+                    if got != sorted(float(t) for t in v):
+                        return False
+                elif not symeq(str(gv).replace("y =", "").strip(),
+                               str(v)):
+                    return False
+            return True
         except Exception:
             return False
     return symeq(rs, ans)  # "sym" default

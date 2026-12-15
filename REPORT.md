@@ -160,11 +160,12 @@ trofeu.
 
 ---
 
-## Benchmark CAS — calcul simbolic (15 dec 2026, set nou)
+## Benchmark CAS — calcul simbolic (15–16 dec 2026, set nou)
 
 Set separat, generat pentru capabilitățile noi de calcul
-simbolic pe care RoMath nu le acoperă: **148 probleme**,
+simbolic pe care RoMath nu le acoperă: **225 probleme**,
 ground truth calculat independent (nu prin motor), seed fix.
+Extins în 16 dec cu +77 iteme pe familiile v6–v8.
 
 | Familie | Iteme | Ce verifică |
 |---|---|---|
@@ -184,14 +185,39 @@ ground truth calculat independent (nu prin motor), seed fix.
 | polydiv | 6 | împărțire polinoame (cât+rest) |
 | fracp | 4 | fracții simple |
 | cnk | 6 | combinări/permutări |
+| salariu | 4 | brut→net RO (CAS/CASS/impozit) |
+| tvacalc | 3 | TVA 19% adăugare/extragere |
+| afirm | 6 | afirmații matematice: ADEVARAT/FALS |
+| incert | 4 | propagare erori ± (sumă/produs) |
+| pasi | 3 | ecuații gr.2 cu pași (Δ, rădăcini) |
+| gradient | 3 | derivate parțiale |
+| hessian | 1 | matrice Hessiană |
+| interpol | 2 | interpolare liniară |
+| romanx | 6 | cifre romane ↔ arabe |
+| trigsolv | 2 | ecuații trigonometrice [0,2π) |
+| explog | 6 | ecuații exponențiale/logaritmice |
+| cplxpow | 3 | puteri numere complexe |
+| cmmdcpoly | 2 | cmmdc polinoame |
+| dividende | 2 | impozit dividende RO |
+| matmul/matrang/transp | 5 | operații matrici |
+| fval | 3 | evaluare f(a) pentru f(x) |
+| intdef | 2 | integrale definite (incl. improprie) |
+| radical | 4 | simplificare exactă √ |
+| volrev | 2 | volum corp de rotație π∫f² |
+| arclen | 1 | lungime arc ∫√(1+f'²) |
+| asimptote | 2 | verticale + orizontale |
+| inflexiune | 2 | puncte de inflexiune |
+| impozitm | 2 | microîntreprindere 1%/3% |
+| impauto | 4 | impozit auto RO pe trepte cmc |
+| unitvechi | 3 | măsuri vechi RO → metric |
 
 ## Rezultat CAS
 
 | Metrică | Valoare |
 |---|---|
-| Iteme | 148 |
-| dovedit (acoperire) | 148 (100%) |
-| **corecte** | **148 (100%)** |
+| Iteme | 225 |
+| dovedit (acoperire) | 225 (100%) |
+| **corecte** | **225 (100%)** |
 | GRESIT | **0** |
 | necunoscut | 0 |
 
@@ -202,6 +228,11 @@ caracteristic. Prima rundă a expus un bug real (bound
 `infinit` neparsat → `harmonic(f*i**3*n**2*t)`); reparat
 în motor, run final curat.
 
-Artefacte: `cas_problems.jsonl` (148 iteme + referințe),
+Extensia 16 dec a expus un al doilea bug real: serverul
+normalizează `^` → `**` înainte de parsare, iar parserii
+exponentiali cereau `^` literal (`2**x` cădea pe solverul
+generic); reparat în motor, ambele forme acceptate.
+
+Artefacte: `cas_problems.jsonl` (225 iteme + referințe),
 `run_cas_eval.py` (runner + comparator), `cas_results.jsonl`
 (output complet), `gen_cas_eval.py` (generator, seed=42).

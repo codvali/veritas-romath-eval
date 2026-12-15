@@ -39,19 +39,22 @@ matrice). Prima re-rulare a expus 2 regresii reale în
 capabilitățile noi, reparate în motor înainte de run-ul
 final. Detalii în `REPORT.md`.
 
-### Benchmark CAS (15 dec 2026)
+### Benchmark CAS (15–16 dec 2026)
 
 Al doilea set, pentru capabilitățile simbolice noi:
-**148 probleme** de calcul diferențial și algebră
-(ecuații, derivate, integrale, inecuații, serii Taylor,
-ecuații diferențiale, sume Σ, vectori, numere complexe,
-polinoame, combinatorică).
+**225 probleme** de calcul diferențial, algebră și
+matematici aplicate românești (ecuații, derivate,
+integrale, inecuații, serii Taylor, EDO, sume Σ,
+vectori, complexe, transcendente trigo/exp/log,
+matrici, gradient/Hessian, asimptote, radicali
+exacți, geometrie de rotație, fiscalitate RO,
+incertitudini, cifre romane).
 
 | Metrică | Valoare |
 |---|---|
-| Iteme | 148 |
-| dovedit | 148 (100%) |
-| **corecte** | **148 (100%)** |
+| Iteme | 225 |
+| dovedit | 225 (100%) |
+| **corecte** | **225 (100%)** |
 | GRESIT | **0** |
 
 Comparație simbolică (egalitate matematică, nu string-match).
@@ -64,7 +67,7 @@ Artefacte: `cas_problems.jsonl` · `run_cas_eval.py` ·
 problems.jsonl                635 {module, question, answer}
 run_veritas_eval.py           runner 8 threads → POST /api/verify
 veritas_romath_results.jsonl  rezultatul run-ului final
-cas_problems.jsonl            148 iteme CAS + referințe sympy
+cas_problems.jsonl            225 iteme CAS + referințe sympy
 gen_cas_eval.py               generator CAS (seed=42)
 run_cas_eval.py               runner CAS + comparator simbolic
 cas_results.jsonl             rezultatul run-ului CAS
