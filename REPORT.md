@@ -157,3 +157,51 @@ gresite pe iteme de calcul simbolic); au fost reparate în
 motor și re-verificate înainte de run-ul final — benchmark-ul
 public a funcționat exact ca detector de regresie, nu ca
 trofeu.
+
+---
+
+## Benchmark CAS — calcul simbolic (15 dec 2026, set nou)
+
+Set separat, generat pentru capabilitățile noi de calcul
+simbolic pe care RoMath nu le acoperă: **148 probleme**,
+ground truth calculat independent (nu prin motor), seed fix.
+
+| Familie | Iteme | Ce verifică |
+|---|---|---|
+| solve | 12 | ecuații cu rădăcini întregi |
+| deriv | 14 | derivate polinoame/trigo/exp/log |
+| integr | 20 | integrale definite + nedefinite |
+| limite | 5 | limite clasice (sin x/x, e, 1/x) |
+| ineq | 16 | inecuații pătratice → intervale |
+| taylor | 6 | serii Taylor sin/cos/exp/log/radical |
+| zerouri | 8 | zerouri reale (mulțimi) |
+| extreme | 8 | min/max local |
+| ode | 6 | ecuații diferențiale (y'=ky, y''+y) |
+| sumasim | 5 | sume Σ numerice + simbolice |
+| progresii | 12 | aritmetice + geometrice (an, Sn) |
+| cplx | 8 | aritmetică complexă + modul |
+| vectori | 12 | produs scalar + vectorial |
+| polydiv | 6 | împărțire polinoame (cât+rest) |
+| fracp | 4 | fracții simple |
+| cnk | 6 | combinări/permutări |
+
+## Rezultat CAS
+
+| Metrică | Valoare |
+|---|---|
+| Iteme | 148 |
+| dovedit (acoperire) | 148 (100%) |
+| **corecte** | **148 (100%)** |
+| GRESIT | **0** |
+| necunoscut | 0 |
+
+Comparație **simbolică**, nu string-match: egalitate
+matematică `simplify(a-b)==0`, mulțimi de intervale comparate
+structural, soluții EDO verificate prin prezența termenului
+caracteristic. Prima rundă a expus un bug real (bound
+`infinit` neparsat → `harmonic(f*i**3*n**2*t)`); reparat
+în motor, run final curat.
+
+Artefacte: `cas_problems.jsonl` (148 iteme + referințe),
+`run_cas_eval.py` (runner + comparator), `cas_results.jsonl`
+(output complet), `gen_cas_eval.py` (generator, seed=42).

@@ -1,0 +1,148 @@
+{"q": "rezolva x**2 + 15*x + 54=0", "fam": "solve", "ans": "[-9, -6]", "mode": "setnum"}
+{"q": "rezolva x**2 + 3*x + 2=0", "fam": "solve", "ans": "[-2, -1]", "mode": "setnum"}
+{"q": "rezolva x**2 + 7*x + 10=0", "fam": "solve", "ans": "[-5, -2]", "mode": "setnum"}
+{"q": "rezolva x**2 - 2*x - 48=0", "fam": "solve", "ans": "[-6, 8]", "mode": "setnum"}
+{"q": "rezolva x**2 + 3*x - 28=0", "fam": "solve", "ans": "[-7, 4]", "mode": "setnum"}
+{"q": "rezolva x**2 + 17*x + 72=0", "fam": "solve", "ans": "[-9, -8]", "mode": "setnum"}
+{"q": "rezolva x**2 + 10*x + 21=0", "fam": "solve", "ans": "[-7, -3]", "mode": "setnum"}
+{"q": "rezolva x**2 - 5*x - 14=0", "fam": "solve", "ans": "[-2, 7]", "mode": "setnum"}
+{"q": "rezolva x**2 + x - 72=0", "fam": "solve", "ans": "[-9, 8]", "mode": "setnum"}
+{"q": "rezolva x**2 - 5*x - 24=0", "fam": "solve", "ans": "[-3, 8]", "mode": "setnum"}
+{"q": "rezolva x**2 - 2*x - 8=0", "fam": "solve", "ans": "[-2, 4]", "mode": "setnum"}
+{"q": "rezolva x**2 - 4*x - 5=0", "fam": "solve", "ans": "[-1, 5]", "mode": "setnum"}
+{"q": "derivata x**2 + 4*x - 4", "fam": "deriv", "ans": "2*x + 4", "mode": "sym"}
+{"q": "derivata -7*x**4 - 6*x**3 + x**2 - 3*x - 5", "fam": "deriv", "ans": "-28*x**3 - 18*x**2 + 2*x - 3", "mode": "sym"}
+{"q": "derivata -8*x**5 - x**4 + 10*x**3 + 2*x**2 + 2*x - 6", "fam": "deriv", "ans": "-40*x**4 - 4*x**3 + 30*x**2 + 4*x + 2", "mode": "sym"}
+{"q": "derivata 8*x**4 - 7*x**3 + 3*x**2 - 6*x + 8", "fam": "deriv", "ans": "32*x**3 - 21*x**2 + 6*x - 6", "mode": "sym"}
+{"q": "derivata -2*x**4 - 8*x**3 - 7*x**2 - 3*x + 9", "fam": "deriv", "ans": "-8*x**3 - 24*x**2 - 14*x - 3", "mode": "sym"}
+{"q": "derivata -x**4 + 3*x**3 - 6*x**2 - 2*x - 7", "fam": "deriv", "ans": "-4*x**3 + 9*x**2 - 12*x - 2", "mode": "sym"}
+{"q": "derivata -x**5 - 3*x**4 + 2*x**3 + 2*x**2 - 4*x + 2", "fam": "deriv", "ans": "-5*x**4 - 12*x**3 + 6*x**2 + 4*x - 4", "mode": "sym"}
+{"q": "derivata 8*x**2 - 4*x + 10", "fam": "deriv", "ans": "16*x - 4", "mode": "sym"}
+{"q": "derivata -x**3 + 3*x**2 + 5*x - 4", "fam": "deriv", "ans": "-3*x**2 + 6*x + 5", "mode": "sym"}
+{"q": "derivata -8*x**3 - 2*x**2 - 8*x + 1", "fam": "deriv", "ans": "-24*x**2 - 4*x - 8", "mode": "sym"}
+{"q": "derivata x*sin(x)", "fam": "deriv", "ans": "x*cos(x) + sin(x)", "mode": "sym"}
+{"q": "derivata sin(x)**2", "fam": "deriv", "ans": "2*sin(x)*cos(x)", "mode": "sym"}
+{"q": "derivata x**2*exp(x)", "fam": "deriv", "ans": "x**2*exp(x) + 2*x*exp(x)", "mode": "sym"}
+{"q": "derivata log(x)/x", "fam": "deriv", "ans": "-log(x)/x**2 + x**(-2)", "mode": "sym"}
+{"q": "integrala -3*x**3 - 7*x**2 - x + 3", "fam": "integr", "ans": "-3*x**4/4 - 7*x**3/3 - x**2/2 + 3*x", "mode": "sym"}
+{"q": "integrala 5*x**3 + 3*x**2 + 6*x - 3", "fam": "integr", "ans": "5*x**4/4 + x**3 + 3*x**2 - 3*x", "mode": "sym"}
+{"q": "integrala -2*x**2 - 5*x - 1", "fam": "integr", "ans": "-2*x**3/3 - 5*x**2/2 - x", "mode": "sym"}
+{"q": "integrala 3*x**3 + 9*x**2 + 4*x + 9", "fam": "integr", "ans": "3*x**4/4 + 3*x**3 + 2*x**2 + 9*x", "mode": "sym"}
+{"q": "integrala 6*x**3 + 7*x**2 - 5*x - 2", "fam": "integr", "ans": "3*x**4/2 + 7*x**3/3 - 5*x**2/2 - 2*x", "mode": "sym"}
+{"q": "integrala -6*x - 8", "fam": "integr", "ans": "-3*x**2 - 8*x", "mode": "sym"}
+{"q": "integrala 10*x**2 + 4*x - 4", "fam": "integr", "ans": "10*x**3/3 + 2*x**2 - 4*x", "mode": "sym"}
+{"q": "integrala 3*x + 3", "fam": "integr", "ans": "3*x**2/2 + 3*x", "mode": "sym"}
+{"q": "integrala sin(x)", "fam": "integr", "ans": "-cos(x)", "mode": "sym"}
+{"q": "integrala cos(x)", "fam": "integr", "ans": "sin(x)", "mode": "sym"}
+{"q": "integrala exp(x)", "fam": "integr", "ans": "exp(x)", "mode": "sym"}
+{"q": "integrala 1/x", "fam": "integr", "ans": "log(x)", "mode": "sym"}
+{"q": "integrala 7*x**2 + 5*x + 10 de la -1 la 5", "fam": "integr", "ans": "414", "mode": "num"}
+{"q": "integrala 8*x**2 - 6*x - 9 de la -1 la 3", "fam": "integr", "ans": "44/3", "mode": "num"}
+{"q": "integrala 4*x**2 - 6 de la -2 la 4", "fam": "integr", "ans": "60", "mode": "num"}
+{"q": "integrala 7*x**2 - x - 9 de la -2 la 5", "fam": "integr", "ans": "1421/6", "mode": "num"}
+{"q": "integrala 7*x**2 - 6 de la -2 la 2", "fam": "integr", "ans": "40/3", "mode": "num"}
+{"q": "integrala 8*x**2 - 4*x + 2 de la -3 la 5", "fam": "integr", "ans": "1168/3", "mode": "num"}
+{"q": "integrala -9*x**2 + 6*x + 1 de la -3 la 3", "fam": "integr", "ans": "-156", "mode": "num"}
+{"q": "integrala -8*x**2 - 2*x de la -2 la 5", "fam": "integr", "ans": "-1127/3", "mode": "num"}
+{"q": "limita sin(x)/x la 0", "fam": "limite", "ans": "1", "mode": "sym"}
+{"q": "limita (1+1/x)**x la infinit", "fam": "limite", "ans": "E", "mode": "sym"}
+{"q": "limita x**2 la 3", "fam": "limite", "ans": "9", "mode": "sym"}
+{"q": "limita 1/x la infinit", "fam": "limite", "ans": "0", "mode": "sym"}
+{"q": "limita (x**2-1)/(x-1) la 1", "fam": "limite", "ans": "2", "mode": "sym"}
+{"q": "inecuatia x**2 - x - 30>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, -5), Interval.open(6, oo))", "mode": "set"}
+{"q": "inecuatia x**2 - x - 30<0", "fam": "ineq", "ans": "Interval.open(-5, 6)", "mode": "set"}
+{"q": "inecuatia x**2 - 6*x + 5>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, 1), Interval.open(5, oo))", "mode": "set"}
+{"q": "inecuatia x**2 - 6*x + 5<0", "fam": "ineq", "ans": "Interval.open(1, 5)", "mode": "set"}
+{"q": "inecuatia x**2 + 3*x - 10>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, -5), Interval.open(2, oo))", "mode": "set"}
+{"q": "inecuatia x**2 + 3*x - 10<0", "fam": "ineq", "ans": "Interval.open(-5, 2)", "mode": "set"}
+{"q": "inecuatia x**2 - 2*x - 24>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, -4), Interval.open(6, oo))", "mode": "set"}
+{"q": "inecuatia x**2 - 2*x - 24<0", "fam": "ineq", "ans": "Interval.open(-4, 6)", "mode": "set"}
+{"q": "inecuatia x**2 - 16>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, -4), Interval.open(4, oo))", "mode": "set"}
+{"q": "inecuatia x**2 - 16<0", "fam": "ineq", "ans": "Interval.open(-4, 4)", "mode": "set"}
+{"q": "inecuatia x**2 - 3*x + 2>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, 1), Interval.open(2, oo))", "mode": "set"}
+{"q": "inecuatia x**2 - 3*x + 2<0", "fam": "ineq", "ans": "Interval.open(1, 2)", "mode": "set"}
+{"q": "inecuatia x**2 + 6*x + 8>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, -4), Interval.open(-2, oo))", "mode": "set"}
+{"q": "inecuatia x**2 + 6*x + 8<0", "fam": "ineq", "ans": "Interval.open(-4, -2)", "mode": "set"}
+{"q": "inecuatia x**2 - 5*x + 6>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, 2), Interval.open(3, oo))", "mode": "set"}
+{"q": "inecuatia x**2 - 5*x + 6<0", "fam": "ineq", "ans": "Interval.open(2, 3)", "mode": "set"}
+{"q": "taylor sin(x) la 0 ordin 5", "fam": "taylor", "ans": "x - x**3/6 + x**5/120 + O(x**6)", "mode": "taylor"}
+{"q": "taylor cos(x) la 0 ordin 4", "fam": "taylor", "ans": "1 - x**2/2 + x**4/24 + O(x**5)", "mode": "taylor"}
+{"q": "taylor E**x la 0 ordin 4", "fam": "taylor", "ans": "1 + x + x**2/2 + x**3/6 + x**4/24 + O(x**5)", "mode": "taylor"}
+{"q": "taylor 1/(1-x) la 0 ordin 5", "fam": "taylor", "ans": "1 + x + x**2 + x**3 + x**4 + x**5 + O(x**6)", "mode": "taylor"}
+{"q": "taylor log(1+x) la 0 ordin 4", "fam": "taylor", "ans": "x - x**2/2 + x**3/3 - x**4/4 + O(x**5)", "mode": "taylor"}
+{"q": "taylor sqrt(1+x) la 0 ordin 4", "fam": "taylor", "ans": "1 + x/2 - x**2/8 + x**3/16 - 5*x**4/128 + O(x**5)", "mode": "taylor"}
+{"q": "zerourile functiei x**2 - 3*x - 10", "fam": "zerouri", "ans": "{-2, 5}", "mode": "set"}
+{"q": "zerourile functiei x**2 + x - 2", "fam": "zerouri", "ans": "{-2, 1}", "mode": "set"}
+{"q": "zerourile functiei x**2 - 7*x + 12", "fam": "zerouri", "ans": "{3, 4}", "mode": "set"}
+{"q": "zerourile functiei x**2 - 14*x + 48", "fam": "zerouri", "ans": "{6, 8}", "mode": "set"}
+{"q": "zerourile functiei x**2 + 6*x + 5", "fam": "zerouri", "ans": "{-5, -1}", "mode": "set"}
+{"q": "zerourile functiei x**2 + 7*x + 6", "fam": "zerouri", "ans": "{-6, -1}", "mode": "set"}
+{"q": "zerourile functiei x**2 + 6*x - 16", "fam": "zerouri", "ans": "{-8, 2}", "mode": "set"}
+{"q": "zerourile functiei x**2 - 7*x - 8", "fam": "zerouri", "ans": "{-1, 8}", "mode": "set"}
+{"q": "maximul lui -3*x**2 - 24*x - 56", "fam": "extreme", "ans": "maxim la x=-4", "mode": "substr"}
+{"q": "maximul lui -2*x**2 - 16*x - 40", "fam": "extreme", "ans": "maxim la x=-4", "mode": "substr"}
+{"q": "maximul lui -x**2 - 8*x - 9", "fam": "extreme", "ans": "maxim la x=-4", "mode": "substr"}
+{"q": "maximul lui -2*x**2 - 4*x + 4", "fam": "extreme", "ans": "maxim la x=-1", "mode": "substr"}
+{"q": "maximul lui -2*x**2 + 12*x - 23", "fam": "extreme", "ans": "maxim la x=3", "mode": "substr"}
+{"q": "minimul lui 3*x**2 - 24*x + 57", "fam": "extreme", "ans": "minim la x=4", "mode": "substr"}
+{"q": "minimul lui x**2 + 4*x + 10", "fam": "extreme", "ans": "minim la x=-2", "mode": "substr"}
+{"q": "minimul lui x**2 + 4*x - 2", "fam": "extreme", "ans": "minim la x=-2", "mode": "substr"}
+{"q": "rezolva y'=y", "fam": "ode", "ans": "exp(x)", "mode": "ode_ok"}
+{"q": "rezolva y'=3y", "fam": "ode", "ans": "exp(3*x)", "mode": "ode_ok"}
+{"q": "rezolva y'=-2y", "fam": "ode", "ans": "exp(-2*x)", "mode": "ode_ok"}
+{"q": "ecuatia diferentiala y'=x", "fam": "ode", "ans": "x**2/2", "mode": "ode_ok"}
+{"q": "ecuatia diferentiala y''+y=0", "fam": "ode", "ans": "sin", "mode": "ode_ok"}
+{"q": "rezolva y'=2x", "fam": "ode", "ans": "x**2", "mode": "ode_ok"}
+{"q": "suma k de la 1 la 100", "fam": "sumasim", "ans": "5050", "mode": "num"}
+{"q": "suma k de la 1 la n", "fam": "sumasim", "ans": "n**2/2 + n/2", "mode": "sym"}
+{"q": "suma k^2 pentru k de la 1 la 10", "fam": "sumasim", "ans": "385", "mode": "num"}
+{"q": "suma 2^k pentru k de la 0 la 10", "fam": "sumasim", "ans": "2047", "mode": "num"}
+{"q": "suma 1/k^2 pentru k de la 1 la infinit", "fam": "sumasim", "ans": "pi**2/6", "mode": "sym"}
+{"q": "progresie aritmetica a1=4 r=8 n=8", "fam": "progarit", "ans": "{'an': 60, 'Sn': 256}", "mode": "dictnum"}
+{"q": "progresie aritmetica a1=14 r=8 n=10", "fam": "progarit", "ans": "{'an': 86, 'Sn': 500}", "mode": "dictnum"}
+{"q": "progresie aritmetica a1=2 r=3 n=3", "fam": "progarit", "ans": "{'an': 8, 'Sn': 15}", "mode": "dictnum"}
+{"q": "progresie aritmetica a1=13 r=7 n=15", "fam": "progarit", "ans": "{'an': 111, 'Sn': 930}", "mode": "dictnum"}
+{"q": "progresie aritmetica a1=4 r=5 n=6", "fam": "progarit", "ans": "{'an': 29, 'Sn': 99}", "mode": "dictnum"}
+{"q": "progresie aritmetica a1=7 r=9 n=5", "fam": "progarit", "ans": "{'an': 43, 'Sn': 125}", "mode": "dictnum"}
+{"q": "progresie geometrica b1=7 q=3 n=5", "fam": "proggeom", "ans": "{'bn': 567, 'Sn': 847}", "mode": "dictnum"}
+{"q": "progresie geometrica b1=8 q=3 n=3", "fam": "proggeom", "ans": "{'bn': 72, 'Sn': 104}", "mode": "dictnum"}
+{"q": "progresie geometrica b1=8 q=2 n=3", "fam": "proggeom", "ans": "{'bn': 32, 'Sn': 56}", "mode": "dictnum"}
+{"q": "progresie geometrica b1=9 q=2 n=3", "fam": "proggeom", "ans": "{'bn': 36, 'Sn': 63}", "mode": "dictnum"}
+{"q": "progresie geometrica b1=4 q=3 n=6", "fam": "proggeom", "ans": "{'bn': 972, 'Sn': 1456}", "mode": "dictnum"}
+{"q": "progresie geometrica b1=8 q=5 n=4", "fam": "proggeom", "ans": "{'bn': 1000, 'Sn': 1248}", "mode": "dictnum"}
+{"q": "numar complex (1+-5i)*(-3+1i)", "fam": "cplx", "ans": "{'valoare': '2 + 16*I'}", "mode": "dict"}
+{"q": "numar complex (-5+1i)*(-1+2i)", "fam": "cplx", "ans": "{'valoare': '3 - 11*I'}", "mode": "dict"}
+{"q": "numar complex (-1+1i)*(6+6i)", "fam": "cplx", "ans": "{'valoare': '-12'}", "mode": "dict"}
+{"q": "numar complex (3+5i)*(6+2i)", "fam": "cplx", "ans": "{'valoare': '8 + 36*I'}", "mode": "dict"}
+{"q": "numar complex (-3+-2i)*(-1+-2i)", "fam": "cplx", "ans": "{'valoare': '-1 + 8*I'}", "mode": "dict"}
+{"q": "numar complex (-5+4i)*(6+3i)", "fam": "cplx", "ans": "{'valoare': '-42 + 9*I'}", "mode": "dict"}
+{"q": "numar complex (-5+6i)*(0+-5i)", "fam": "cplx", "ans": "{'valoare': '30 + 25*I'}", "mode": "dict"}
+{"q": "numar complex (-5+4i)*(2+3i)", "fam": "cplx", "ans": "{'valoare': '-22 - 7*I'}", "mode": "dict"}
+{"q": "produs scalar (7, -4, -8) (7, -7, -4)", "fam": "vectps", "ans": "109", "mode": "dictnum"}
+{"q": "produs vectorial (7, -4, -8) (7, -7, -4)", "fam": "vectpv", "ans": "[-40, -28, -21]", "mode": "lstnum"}
+{"q": "produs scalar (-7, 10, -7) (-2, 3, -6)", "fam": "vectps", "ans": "86", "mode": "dictnum"}
+{"q": "produs vectorial (-7, 10, -7) (-2, 3, -6)", "fam": "vectpv", "ans": "[-39, -28, -1]", "mode": "lstnum"}
+{"q": "produs scalar (9, -2, 9) (10, -8, 10)", "fam": "vectps", "ans": "196", "mode": "dictnum"}
+{"q": "produs vectorial (9, -2, 9) (10, -8, 10)", "fam": "vectpv", "ans": "[52, 0, -52]", "mode": "lstnum"}
+{"q": "produs scalar (-7, 4, 9) (9, 7, 1)", "fam": "vectps", "ans": "-26", "mode": "dictnum"}
+{"q": "produs vectorial (-7, 4, 9) (9, 7, 1)", "fam": "vectpv", "ans": "[-59, 88, -85]", "mode": "lstnum"}
+{"q": "produs scalar (-1, -3, 1) (-2, -1, 3)", "fam": "vectps", "ans": "8", "mode": "dictnum"}
+{"q": "produs vectorial (-1, -3, 1) (-2, -1, 3)", "fam": "vectpv", "ans": "[-8, 1, -5]", "mode": "lstnum"}
+{"q": "produs scalar (-5, 0, 5) (1, -7, -9)", "fam": "vectps", "ans": "-50", "mode": "dictnum"}
+{"q": "produs vectorial (-5, 0, 5) (1, -7, -9)", "fam": "vectpv", "ans": "[35, -40, 35]", "mode": "lstnum"}
+{"q": "restul impartirii -6*x**3 + 27*x**2 - 17*x - 37 la x-(3)", "fam": "polydiv", "ans": "{'cat': '-6*x**2 + 9*x + 10', 'rest': '-7'}", "mode": "dict"}
+{"q": "restul impartirii -x**3 + 11*x**2 - 31*x + 7 la x-(4)", "fam": "polydiv", "ans": "{'cat': '-x**2 + 7*x - 3', 'rest': '-5'}", "mode": "dict"}
+{"q": "restul impartirii 2*x**3 - 4*x**2 - 5*x + 7 la x-(1)", "fam": "polydiv", "ans": "{'cat': '2*x**2 - 2*x - 7', 'rest': '0'}", "mode": "dict"}
+{"q": "restul impartirii 8*x**2 + 21*x + 20 la x-(-2)", "fam": "polydiv", "ans": "{'cat': '8*x + 5', 'rest': '10'}", "mode": "dict"}
+{"q": "restul impartirii 8*x**2 - 41*x + 30 la x-(4)", "fam": "polydiv", "ans": "{'cat': '8*x - 9', 'rest': '-6'}", "mode": "dict"}
+{"q": "restul impartirii -6*x**3 - 18*x**2 - 13*x + 6 la x-(-2)", "fam": "polydiv", "ans": "{'cat': '-6*x**2 - 6*x - 1', 'rest': '8'}", "mode": "dict"}
+{"q": "descompune in fractii simple 1/(x**2-1)", "fam": "fracp", "ans": "-1/(2*(x + 1)) + 1/(2*(x - 1))", "mode": "sym"}
+{"q": "descompune in fractii simple (x+1)/(x**2+3*x)", "fam": "fracp", "ans": "2/(3*(x + 3)) + 1/(3*x)", "mode": "sym"}
+{"q": "descompune in fractii simple x/(x**2-4)", "fam": "fracp", "ans": "1/(2*(x + 2)) + 1/(2*(x - 2))", "mode": "sym"}
+{"q": "descompune in fractii simple 1/(x*(x+1))", "fam": "fracp", "ans": "-1/(x + 1) + 1/x", "mode": "sym"}
+{"q": "combinari de 7 luate cate 3", "fam": "cnk", "ans": "35", "mode": "num"}
+{"q": "combinari de 9 luate cate 2", "fam": "cnk", "ans": "36", "mode": "num"}
+{"q": "combinari de 10 luate cate 2", "fam": "cnk", "ans": "45", "mode": "num"}
+{"q": "combinari de 15 luate cate 3", "fam": "cnk", "ans": "455", "mode": "num"}
+{"q": "combinari de 13 luate cate 4", "fam": "cnk", "ans": "715", "mode": "num"}
+{"q": "combinari de 9 luate cate 1", "fam": "cnk", "ans": "9", "mode": "num"}

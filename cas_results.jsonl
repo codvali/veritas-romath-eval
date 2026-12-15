@@ -1,0 +1,148 @@
+{"q": "rezolva x**2 + 15*x + 54=0", "fam": "solve", "ans": "[-9, -6]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-9', '-6']}", "ok": true}
+{"q": "rezolva x**2 + 3*x + 2=0", "fam": "solve", "ans": "[-2, -1]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-2', '-1']}", "ok": true}
+{"q": "rezolva x**2 + 7*x + 10=0", "fam": "solve", "ans": "[-5, -2]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-5', '-2']}", "ok": true}
+{"q": "rezolva x**2 - 2*x - 48=0", "fam": "solve", "ans": "[-6, 8]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-6', '8']}", "ok": true}
+{"q": "rezolva x**2 + 3*x - 28=0", "fam": "solve", "ans": "[-7, 4]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-7', '4']}", "ok": true}
+{"q": "rezolva x**2 + 17*x + 72=0", "fam": "solve", "ans": "[-9, -8]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-9', '-8']}", "ok": true}
+{"q": "rezolva x**2 + 10*x + 21=0", "fam": "solve", "ans": "[-7, -3]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-7', '-3']}", "ok": true}
+{"q": "rezolva x**2 - 5*x - 14=0", "fam": "solve", "ans": "[-2, 7]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-2', '7']}", "ok": true}
+{"q": "rezolva x**2 + x - 72=0", "fam": "solve", "ans": "[-9, 8]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-9', '8']}", "ok": true}
+{"q": "rezolva x**2 - 5*x - 24=0", "fam": "solve", "ans": "[-3, 8]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-3', '8']}", "ok": true}
+{"q": "rezolva x**2 - 2*x - 8=0", "fam": "solve", "ans": "[-2, 4]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-2', '4']}", "ok": true}
+{"q": "rezolva x**2 - 4*x - 5=0", "fam": "solve", "ans": "[-1, 5]", "verdict": "dovedit", "family": "solve", "right": "{'radacini': ['-1', '5']}", "ok": true}
+{"q": "derivata x**2 + 4*x - 4", "fam": "deriv", "ans": "2*x + 4", "verdict": "dovedit", "family": "deriv", "right": "2*x + 4", "ok": true}
+{"q": "derivata -7*x**4 - 6*x**3 + x**2 - 3*x - 5", "fam": "deriv", "ans": "-28*x**3 - 18*x**2 + 2*x - 3", "verdict": "dovedit", "family": "deriv", "right": "-28*x**3 - 18*x**2 + 2*x - 3", "ok": true}
+{"q": "derivata -8*x**5 - x**4 + 10*x**3 + 2*x**2 + 2*x - 6", "fam": "deriv", "ans": "-40*x**4 - 4*x**3 + 30*x**2 + 4*x + 2", "verdict": "dovedit", "family": "deriv", "right": "-40*x**4 - 4*x**3 + 30*x**2 + 4*x + 2", "ok": true}
+{"q": "derivata 8*x**4 - 7*x**3 + 3*x**2 - 6*x + 8", "fam": "deriv", "ans": "32*x**3 - 21*x**2 + 6*x - 6", "verdict": "dovedit", "family": "deriv", "right": "32*x**3 - 21*x**2 + 6*x - 6", "ok": true}
+{"q": "derivata -2*x**4 - 8*x**3 - 7*x**2 - 3*x + 9", "fam": "deriv", "ans": "-8*x**3 - 24*x**2 - 14*x - 3", "verdict": "dovedit", "family": "deriv", "right": "-8*x**3 - 24*x**2 - 14*x - 3", "ok": true}
+{"q": "derivata -x**4 + 3*x**3 - 6*x**2 - 2*x - 7", "fam": "deriv", "ans": "-4*x**3 + 9*x**2 - 12*x - 2", "verdict": "dovedit", "family": "deriv", "right": "-4*x**3 + 9*x**2 - 12*x - 2", "ok": true}
+{"q": "derivata -x**5 - 3*x**4 + 2*x**3 + 2*x**2 - 4*x + 2", "fam": "deriv", "ans": "-5*x**4 - 12*x**3 + 6*x**2 + 4*x - 4", "verdict": "dovedit", "family": "deriv", "right": "-5*x**4 - 12*x**3 + 6*x**2 + 4*x - 4", "ok": true}
+{"q": "derivata 8*x**2 - 4*x + 10", "fam": "deriv", "ans": "16*x - 4", "verdict": "dovedit", "family": "deriv", "right": "16*x - 4", "ok": true}
+{"q": "derivata -x**3 + 3*x**2 + 5*x - 4", "fam": "deriv", "ans": "-3*x**2 + 6*x + 5", "verdict": "dovedit", "family": "deriv", "right": "-3*x**2 + 6*x + 5", "ok": true}
+{"q": "derivata -8*x**3 - 2*x**2 - 8*x + 1", "fam": "deriv", "ans": "-24*x**2 - 4*x - 8", "verdict": "dovedit", "family": "deriv", "right": "-24*x**2 - 4*x - 8", "ok": true}
+{"q": "derivata x*sin(x)", "fam": "deriv", "ans": "x*cos(x) + sin(x)", "verdict": "dovedit", "family": "deriv", "right": "x*cos(x) + sin(x)", "ok": true}
+{"q": "derivata sin(x)**2", "fam": "deriv", "ans": "2*sin(x)*cos(x)", "verdict": "dovedit", "family": "deriv", "right": "2*sin(x)*cos(x)", "ok": true}
+{"q": "derivata x**2*exp(x)", "fam": "deriv", "ans": "x**2*exp(x) + 2*x*exp(x)", "verdict": "dovedit", "family": "deriv", "right": "x**2*exp(x) + 2*x*exp(x)", "ok": true}
+{"q": "derivata log(x)/x", "fam": "deriv", "ans": "-log(x)/x**2 + x**(-2)", "verdict": "dovedit", "family": "deriv", "right": "-log(x)/x**2 + x**(-2)", "ok": true}
+{"q": "integrala -3*x**3 - 7*x**2 - x + 3", "fam": "integr", "ans": "-3*x**4/4 - 7*x**3/3 - x**2/2 + 3*x", "verdict": "dovedit", "family": "integr", "right": "-3*x**4/4 - 7*x**3/3 - x**2/2 + 3*x", "ok": true}
+{"q": "integrala 5*x**3 + 3*x**2 + 6*x - 3", "fam": "integr", "ans": "5*x**4/4 + x**3 + 3*x**2 - 3*x", "verdict": "dovedit", "family": "integr", "right": "5*x**4/4 + x**3 + 3*x**2 - 3*x", "ok": true}
+{"q": "integrala -2*x**2 - 5*x - 1", "fam": "integr", "ans": "-2*x**3/3 - 5*x**2/2 - x", "verdict": "dovedit", "family": "integr", "right": "-2*x**3/3 - 5*x**2/2 - x", "ok": true}
+{"q": "integrala 3*x**3 + 9*x**2 + 4*x + 9", "fam": "integr", "ans": "3*x**4/4 + 3*x**3 + 2*x**2 + 9*x", "verdict": "dovedit", "family": "integr", "right": "3*x**4/4 + 3*x**3 + 2*x**2 + 9*x", "ok": true}
+{"q": "integrala 6*x**3 + 7*x**2 - 5*x - 2", "fam": "integr", "ans": "3*x**4/2 + 7*x**3/3 - 5*x**2/2 - 2*x", "verdict": "dovedit", "family": "integr", "right": "3*x**4/2 + 7*x**3/3 - 5*x**2/2 - 2*x", "ok": true}
+{"q": "integrala -6*x - 8", "fam": "integr", "ans": "-3*x**2 - 8*x", "verdict": "dovedit", "family": "integr", "right": "-3*x**2 - 8*x", "ok": true}
+{"q": "integrala 10*x**2 + 4*x - 4", "fam": "integr", "ans": "10*x**3/3 + 2*x**2 - 4*x", "verdict": "dovedit", "family": "integr", "right": "10*x**3/3 + 2*x**2 - 4*x", "ok": true}
+{"q": "integrala 3*x + 3", "fam": "integr", "ans": "3*x**2/2 + 3*x", "verdict": "dovedit", "family": "integr", "right": "3*x**2/2 + 3*x", "ok": true}
+{"q": "integrala sin(x)", "fam": "integr", "ans": "-cos(x)", "verdict": "dovedit", "family": "integr", "right": "-cos(x)", "ok": true}
+{"q": "integrala cos(x)", "fam": "integr", "ans": "sin(x)", "verdict": "dovedit", "family": "integr", "right": "sin(x)", "ok": true}
+{"q": "integrala exp(x)", "fam": "integr", "ans": "exp(x)", "verdict": "dovedit", "family": "integr", "right": "exp(x)", "ok": true}
+{"q": "integrala 1/x", "fam": "integr", "ans": "log(x)", "verdict": "dovedit", "family": "integr", "right": "log(x)", "ok": true}
+{"q": "integrala 7*x**2 + 5*x + 10 de la -1 la 5", "fam": "integr", "ans": "414", "verdict": "dovedit", "family": "integr", "right": "414", "ok": true}
+{"q": "integrala 8*x**2 - 6*x - 9 de la -1 la 3", "fam": "integr", "ans": "44/3", "verdict": "dovedit", "family": "integr", "right": "44/3", "ok": true}
+{"q": "integrala 4*x**2 - 6 de la -2 la 4", "fam": "integr", "ans": "60", "verdict": "dovedit", "family": "integr", "right": "60", "ok": true}
+{"q": "integrala 7*x**2 - x - 9 de la -2 la 5", "fam": "integr", "ans": "1421/6", "verdict": "dovedit", "family": "integr", "right": "1421/6", "ok": true}
+{"q": "integrala 7*x**2 - 6 de la -2 la 2", "fam": "integr", "ans": "40/3", "verdict": "dovedit", "family": "integr", "right": "40/3", "ok": true}
+{"q": "integrala 8*x**2 - 4*x + 2 de la -3 la 5", "fam": "integr", "ans": "1168/3", "verdict": "dovedit", "family": "integr", "right": "1168/3", "ok": true}
+{"q": "integrala -9*x**2 + 6*x + 1 de la -3 la 3", "fam": "integr", "ans": "-156", "verdict": "dovedit", "family": "integr", "right": "-156", "ok": true}
+{"q": "integrala -8*x**2 - 2*x de la -2 la 5", "fam": "integr", "ans": "-1127/3", "verdict": "dovedit", "family": "integr", "right": "-1127/3", "ok": true}
+{"q": "limita sin(x)/x la 0", "fam": "limite", "ans": "1", "verdict": "dovedit", "family": "limite", "right": "1", "ok": true}
+{"q": "limita (1+1/x)**x la infinit", "fam": "limite", "ans": "E", "verdict": "dovedit", "family": "limite", "right": "E", "ok": true}
+{"q": "limita x**2 la 3", "fam": "limite", "ans": "9", "verdict": "dovedit", "family": "limite", "right": "9", "ok": true}
+{"q": "limita 1/x la infinit", "fam": "limite", "ans": "0", "verdict": "dovedit", "family": "limite", "right": "0", "ok": true}
+{"q": "limita (x**2-1)/(x-1) la 1", "fam": "limite", "ans": "2", "verdict": "dovedit", "family": "limite", "right": "2", "ok": true}
+{"q": "inecuatia x**2 - x - 30>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, -5), Interval.open(6, oo))", "verdict": "dovedit", "family": "ineq", "right": "Union(Interval.open(-oo, -5), Interval.open(6, oo))", "ok": true}
+{"q": "inecuatia x**2 - x - 30<0", "fam": "ineq", "ans": "Interval.open(-5, 6)", "verdict": "dovedit", "family": "ineq", "right": "Interval.open(-5, 6)", "ok": true}
+{"q": "inecuatia x**2 - 6*x + 5>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, 1), Interval.open(5, oo))", "verdict": "dovedit", "family": "ineq", "right": "Union(Interval.open(-oo, 1), Interval.open(5, oo))", "ok": true}
+{"q": "inecuatia x**2 - 6*x + 5<0", "fam": "ineq", "ans": "Interval.open(1, 5)", "verdict": "dovedit", "family": "ineq", "right": "Interval.open(1, 5)", "ok": true}
+{"q": "inecuatia x**2 + 3*x - 10>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, -5), Interval.open(2, oo))", "verdict": "dovedit", "family": "ineq", "right": "Union(Interval.open(-oo, -5), Interval.open(2, oo))", "ok": true}
+{"q": "inecuatia x**2 + 3*x - 10<0", "fam": "ineq", "ans": "Interval.open(-5, 2)", "verdict": "dovedit", "family": "ineq", "right": "Interval.open(-5, 2)", "ok": true}
+{"q": "inecuatia x**2 - 2*x - 24>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, -4), Interval.open(6, oo))", "verdict": "dovedit", "family": "ineq", "right": "Union(Interval.open(-oo, -4), Interval.open(6, oo))", "ok": true}
+{"q": "inecuatia x**2 - 2*x - 24<0", "fam": "ineq", "ans": "Interval.open(-4, 6)", "verdict": "dovedit", "family": "ineq", "right": "Interval.open(-4, 6)", "ok": true}
+{"q": "inecuatia x**2 - 16>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, -4), Interval.open(4, oo))", "verdict": "dovedit", "family": "ineq", "right": "Union(Interval.open(-oo, -4), Interval.open(4, oo))", "ok": true}
+{"q": "inecuatia x**2 - 16<0", "fam": "ineq", "ans": "Interval.open(-4, 4)", "verdict": "dovedit", "family": "ineq", "right": "Interval.open(-4, 4)", "ok": true}
+{"q": "inecuatia x**2 - 3*x + 2>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, 1), Interval.open(2, oo))", "verdict": "dovedit", "family": "ineq", "right": "Union(Interval.open(-oo, 1), Interval.open(2, oo))", "ok": true}
+{"q": "inecuatia x**2 - 3*x + 2<0", "fam": "ineq", "ans": "Interval.open(1, 2)", "verdict": "dovedit", "family": "ineq", "right": "Interval.open(1, 2)", "ok": true}
+{"q": "inecuatia x**2 + 6*x + 8>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, -4), Interval.open(-2, oo))", "verdict": "dovedit", "family": "ineq", "right": "Union(Interval.open(-oo, -4), Interval.open(-2, oo))", "ok": true}
+{"q": "inecuatia x**2 + 6*x + 8<0", "fam": "ineq", "ans": "Interval.open(-4, -2)", "verdict": "dovedit", "family": "ineq", "right": "Interval.open(-4, -2)", "ok": true}
+{"q": "inecuatia x**2 - 5*x + 6>0", "fam": "ineq", "ans": "Union(Interval.open(-oo, 2), Interval.open(3, oo))", "verdict": "dovedit", "family": "ineq", "right": "Union(Interval.open(-oo, 2), Interval.open(3, oo))", "ok": true}
+{"q": "inecuatia x**2 - 5*x + 6<0", "fam": "ineq", "ans": "Interval.open(2, 3)", "verdict": "dovedit", "family": "ineq", "right": "Interval.open(2, 3)", "ok": true}
+{"q": "taylor sin(x) la 0 ordin 5", "fam": "taylor", "ans": "x - x**3/6 + x**5/120 + O(x**6)", "verdict": "dovedit", "family": "taylor", "right": "x - x**3/6 + x**5/120 + O(x**6)", "ok": true}
+{"q": "taylor cos(x) la 0 ordin 4", "fam": "taylor", "ans": "1 - x**2/2 + x**4/24 + O(x**5)", "verdict": "dovedit", "family": "taylor", "right": "1 - x**2/2 + x**4/24 + O(x**5)", "ok": true}
+{"q": "taylor E**x la 0 ordin 4", "fam": "taylor", "ans": "1 + x + x**2/2 + x**3/6 + x**4/24 + O(x**5)", "verdict": "dovedit", "family": "taylor", "right": "1 + x + x**2/2 + x**3/6 + x**4/24 + O(x**5)", "ok": true}
+{"q": "taylor 1/(1-x) la 0 ordin 5", "fam": "taylor", "ans": "1 + x + x**2 + x**3 + x**4 + x**5 + O(x**6)", "verdict": "dovedit", "family": "taylor", "right": "1 + x + x**2 + x**3 + x**4 + x**5 + O(x**6)", "ok": true}
+{"q": "taylor log(1+x) la 0 ordin 4", "fam": "taylor", "ans": "x - x**2/2 + x**3/3 - x**4/4 + O(x**5)", "verdict": "dovedit", "family": "taylor", "right": "x - x**2/2 + x**3/3 - x**4/4 + O(x**5)", "ok": true}
+{"q": "taylor sqrt(1+x) la 0 ordin 4", "fam": "taylor", "ans": "1 + x/2 - x**2/8 + x**3/16 - 5*x**4/128 + O(x**5)", "verdict": "dovedit", "family": "taylor", "right": "1 + x/2 - x**2/8 + x**3/16 - 5*x**4/128 + O(x**5)", "ok": true}
+{"q": "zerourile functiei x**2 - 3*x - 10", "fam": "zerouri", "ans": "{-2, 5}", "verdict": "dovedit", "family": "zerouri", "right": "{-2, 5}", "ok": true}
+{"q": "zerourile functiei x**2 + x - 2", "fam": "zerouri", "ans": "{-2, 1}", "verdict": "dovedit", "family": "zerouri", "right": "{-2, 1}", "ok": true}
+{"q": "zerourile functiei x**2 - 7*x + 12", "fam": "zerouri", "ans": "{3, 4}", "verdict": "dovedit", "family": "zerouri", "right": "{3, 4}", "ok": true}
+{"q": "zerourile functiei x**2 - 14*x + 48", "fam": "zerouri", "ans": "{6, 8}", "verdict": "dovedit", "family": "zerouri", "right": "{6, 8}", "ok": true}
+{"q": "zerourile functiei x**2 + 6*x + 5", "fam": "zerouri", "ans": "{-5, -1}", "verdict": "dovedit", "family": "zerouri", "right": "{-5, -1}", "ok": true}
+{"q": "zerourile functiei x**2 + 7*x + 6", "fam": "zerouri", "ans": "{-6, -1}", "verdict": "dovedit", "family": "zerouri", "right": "{-6, -1}", "ok": true}
+{"q": "zerourile functiei x**2 + 6*x - 16", "fam": "zerouri", "ans": "{-8, 2}", "verdict": "dovedit", "family": "zerouri", "right": "{-8, 2}", "ok": true}
+{"q": "zerourile functiei x**2 - 7*x - 8", "fam": "zerouri", "ans": "{-1, 8}", "verdict": "dovedit", "family": "zerouri", "right": "{-1, 8}", "ok": true}
+{"q": "maximul lui -3*x**2 - 24*x - 56", "fam": "extreme", "ans": "maxim la x=-4", "verdict": "dovedit", "family": "extreme", "right": "maxim la x=-4, f=-8", "ok": true}
+{"q": "maximul lui -2*x**2 - 16*x - 40", "fam": "extreme", "ans": "maxim la x=-4", "verdict": "dovedit", "family": "extreme", "right": "maxim la x=-4, f=-8", "ok": true}
+{"q": "maximul lui -x**2 - 8*x - 9", "fam": "extreme", "ans": "maxim la x=-4", "verdict": "dovedit", "family": "extreme", "right": "maxim la x=-4, f=7", "ok": true}
+{"q": "maximul lui -2*x**2 - 4*x + 4", "fam": "extreme", "ans": "maxim la x=-1", "verdict": "dovedit", "family": "extreme", "right": "maxim la x=-1, f=6", "ok": true}
+{"q": "maximul lui -2*x**2 + 12*x - 23", "fam": "extreme", "ans": "maxim la x=3", "verdict": "dovedit", "family": "extreme", "right": "maxim la x=3, f=-5", "ok": true}
+{"q": "minimul lui 3*x**2 - 24*x + 57", "fam": "extreme", "ans": "minim la x=4", "verdict": "dovedit", "family": "extreme", "right": "minim la x=4, f=9", "ok": true}
+{"q": "minimul lui x**2 + 4*x + 10", "fam": "extreme", "ans": "minim la x=-2", "verdict": "dovedit", "family": "extreme", "right": "minim la x=-2, f=6", "ok": true}
+{"q": "minimul lui x**2 + 4*x - 2", "fam": "extreme", "ans": "minim la x=-2", "verdict": "dovedit", "family": "extreme", "right": "minim la x=-2, f=-6", "ok": true}
+{"q": "rezolva y'=y", "fam": "ode", "ans": "exp(x)", "verdict": "dovedit", "family": "ode", "right": "Eq(y(x), C1*exp(x))", "ok": true}
+{"q": "rezolva y'=3y", "fam": "ode", "ans": "exp(3*x)", "verdict": "dovedit", "family": "ode", "right": "Eq(y(x), C1*exp(3*x))", "ok": true}
+{"q": "rezolva y'=-2y", "fam": "ode", "ans": "exp(-2*x)", "verdict": "dovedit", "family": "ode", "right": "Eq(y(x), C1*exp(-2*x))", "ok": true}
+{"q": "ecuatia diferentiala y'=x", "fam": "ode", "ans": "x**2/2", "verdict": "dovedit", "family": "ode", "right": "Eq(y(x), C1 + x**2/2)", "ok": true}
+{"q": "ecuatia diferentiala y''+y=0", "fam": "ode", "ans": "sin", "verdict": "dovedit", "family": "ode", "right": "Eq(y(x), C1*sin(x) + C2*cos(x))", "ok": true}
+{"q": "rezolva y'=2x", "fam": "ode", "ans": "x**2", "verdict": "dovedit", "family": "ode", "right": "Eq(y(x), C1 + x**2)", "ok": true}
+{"q": "suma k de la 1 la 100", "fam": "sumasim", "ans": "5050", "verdict": "dovedit", "family": "sumasim", "right": "5050", "ok": true}
+{"q": "suma k de la 1 la n", "fam": "sumasim", "ans": "n**2/2 + n/2", "verdict": "dovedit", "family": "sumasim", "right": "n**2/2 + n/2", "ok": true}
+{"q": "suma k^2 pentru k de la 1 la 10", "fam": "sumasim", "ans": "385", "verdict": "dovedit", "family": "sumasim", "right": "385", "ok": true}
+{"q": "suma 2^k pentru k de la 0 la 10", "fam": "sumasim", "ans": "2047", "verdict": "dovedit", "family": "sumasim", "right": "2047", "ok": true}
+{"q": "suma 1/k^2 pentru k de la 1 la infinit", "fam": "sumasim", "ans": "pi**2/6", "verdict": "dovedit", "family": "sumasim", "right": "pi**2/6", "ok": true}
+{"q": "progresie aritmetica a1=4 r=8 n=8", "fam": "progarit", "ans": "{'an': 60, 'Sn': 256}", "verdict": "dovedit", "family": "progarit", "right": "{'an': Fraction(60, 1), 'Sn': Fraction(256, 1)}", "ok": true}
+{"q": "progresie aritmetica a1=14 r=8 n=10", "fam": "progarit", "ans": "{'an': 86, 'Sn': 500}", "verdict": "dovedit", "family": "progarit", "right": "{'an': Fraction(86, 1), 'Sn': Fraction(500, 1)}", "ok": true}
+{"q": "progresie aritmetica a1=2 r=3 n=3", "fam": "progarit", "ans": "{'an': 8, 'Sn': 15}", "verdict": "dovedit", "family": "progarit", "right": "{'an': Fraction(8, 1), 'Sn': Fraction(15, 1)}", "ok": true}
+{"q": "progresie aritmetica a1=13 r=7 n=15", "fam": "progarit", "ans": "{'an': 111, 'Sn': 930}", "verdict": "dovedit", "family": "progarit", "right": "{'an': Fraction(111, 1), 'Sn': Fraction(930, 1)}", "ok": true}
+{"q": "progresie aritmetica a1=4 r=5 n=6", "fam": "progarit", "ans": "{'an': 29, 'Sn': 99}", "verdict": "dovedit", "family": "progarit", "right": "{'an': Fraction(29, 1), 'Sn': Fraction(99, 1)}", "ok": true}
+{"q": "progresie aritmetica a1=7 r=9 n=5", "fam": "progarit", "ans": "{'an': 43, 'Sn': 125}", "verdict": "dovedit", "family": "progarit", "right": "{'an': Fraction(43, 1), 'Sn': Fraction(125, 1)}", "ok": true}
+{"q": "progresie geometrica b1=7 q=3 n=5", "fam": "proggeom", "ans": "{'bn': 567, 'Sn': 847}", "verdict": "dovedit", "family": "proggeom", "right": "{'bn': Fraction(567, 1), 'Sn': Fraction(847, 1)}", "ok": true}
+{"q": "progresie geometrica b1=8 q=3 n=3", "fam": "proggeom", "ans": "{'bn': 72, 'Sn': 104}", "verdict": "dovedit", "family": "proggeom", "right": "{'bn': Fraction(72, 1), 'Sn': Fraction(104, 1)}", "ok": true}
+{"q": "progresie geometrica b1=8 q=2 n=3", "fam": "proggeom", "ans": "{'bn': 32, 'Sn': 56}", "verdict": "dovedit", "family": "proggeom", "right": "{'bn': Fraction(32, 1), 'Sn': Fraction(56, 1)}", "ok": true}
+{"q": "progresie geometrica b1=9 q=2 n=3", "fam": "proggeom", "ans": "{'bn': 36, 'Sn': 63}", "verdict": "dovedit", "family": "proggeom", "right": "{'bn': Fraction(36, 1), 'Sn': Fraction(63, 1)}", "ok": true}
+{"q": "progresie geometrica b1=4 q=3 n=6", "fam": "proggeom", "ans": "{'bn': 972, 'Sn': 1456}", "verdict": "dovedit", "family": "proggeom", "right": "{'bn': Fraction(972, 1), 'Sn': Fraction(1456, 1)}", "ok": true}
+{"q": "progresie geometrica b1=8 q=5 n=4", "fam": "proggeom", "ans": "{'bn': 1000, 'Sn': 1248}", "verdict": "dovedit", "family": "proggeom", "right": "{'bn': Fraction(1000, 1), 'Sn': Fraction(1248, 1)}", "ok": true}
+{"q": "numar complex (1+-5i)*(-3+1i)", "fam": "cplx", "ans": "{'valoare': '2 + 16*I'}", "verdict": "dovedit", "family": "cplx", "right": "{'valoare': '2 + 16*I', 'modul': '2*sqrt(65)', 'argument': 'atan(8)'}", "ok": true}
+{"q": "numar complex (-5+1i)*(-1+2i)", "fam": "cplx", "ans": "{'valoare': '3 - 11*I'}", "verdict": "dovedit", "family": "cplx", "right": "{'valoare': '3 - 11*I', 'modul': 'sqrt(130)', 'argument': '-atan(11/3)'}", "ok": true}
+{"q": "numar complex (-1+1i)*(6+6i)", "fam": "cplx", "ans": "{'valoare': '-12'}", "verdict": "dovedit", "family": "cplx", "right": "{'valoare': '-12', 'modul': '12', 'argument': 'pi'}", "ok": true}
+{"q": "numar complex (3+5i)*(6+2i)", "fam": "cplx", "ans": "{'valoare': '8 + 36*I'}", "verdict": "dovedit", "family": "cplx", "right": "{'valoare': '8 + 36*I', 'modul': '4*sqrt(85)', 'argument': 'atan(9/2)'}", "ok": true}
+{"q": "numar complex (-3+-2i)*(-1+-2i)", "fam": "cplx", "ans": "{'valoare': '-1 + 8*I'}", "verdict": "dovedit", "family": "cplx", "right": "{'valoare': '-1 + 8*I', 'modul': 'sqrt(65)', 'argument': 'pi - atan(8)'}", "ok": true}
+{"q": "numar complex (-5+4i)*(6+3i)", "fam": "cplx", "ans": "{'valoare': '-42 + 9*I'}", "verdict": "dovedit", "family": "cplx", "right": "{'valoare': '-42 + 9*I', 'modul': '3*sqrt(205)', 'argument': 'pi - atan(3/14)'}", "ok": true}
+{"q": "numar complex (-5+6i)*(0+-5i)", "fam": "cplx", "ans": "{'valoare': '30 + 25*I'}", "verdict": "dovedit", "family": "cplx", "right": "{'valoare': '30 + 25*I', 'modul': '5*sqrt(61)', 'argument': 'atan(5/6)'}", "ok": true}
+{"q": "numar complex (-5+4i)*(2+3i)", "fam": "cplx", "ans": "{'valoare': '-22 - 7*I'}", "verdict": "dovedit", "family": "cplx", "right": "{'valoare': '-22 - 7*I', 'modul': 'sqrt(533)', 'argument': '-pi + atan(7/22)'}", "ok": true}
+{"q": "produs scalar (7, -4, -8) (7, -7, -4)", "fam": "vectps", "ans": "109", "verdict": "dovedit", "family": "vectps", "right": "{'produs': Fraction(109, 1), 'norma_u': 11.357816691600547, 'norma_v': 10.677078252031311}", "ok": true}
+{"q": "produs vectorial (7, -4, -8) (7, -7, -4)", "fam": "vectpv", "ans": "[-40, -28, -21]", "verdict": "dovedit", "family": "vectpv", "right": "[Fraction(-40, 1), Fraction(-28, 1), Fraction(-21, 1)]", "ok": true}
+{"q": "produs scalar (-7, 10, -7) (-2, 3, -6)", "fam": "vectps", "ans": "86", "verdict": "dovedit", "family": "vectps", "right": "{'produs': Fraction(86, 1), 'norma_u': 14.071247279470288, 'norma_v': 7.0}", "ok": true}
+{"q": "produs vectorial (-7, 10, -7) (-2, 3, -6)", "fam": "vectpv", "ans": "[-39, -28, -1]", "verdict": "dovedit", "family": "vectpv", "right": "[Fraction(-39, 1), Fraction(-28, 1), Fraction(-1, 1)]", "ok": true}
+{"q": "produs scalar (9, -2, 9) (10, -8, 10)", "fam": "vectps", "ans": "196", "verdict": "dovedit", "family": "vectps", "right": "{'produs': Fraction(196, 1), 'norma_u': 12.884098726725126, 'norma_v': 16.24807680927192}", "ok": true}
+{"q": "produs vectorial (9, -2, 9) (10, -8, 10)", "fam": "vectpv", "ans": "[52, 0, -52]", "verdict": "dovedit", "family": "vectpv", "right": "[Fraction(52, 1), Fraction(0, 1), Fraction(-52, 1)]", "ok": true}
+{"q": "produs scalar (-7, 4, 9) (9, 7, 1)", "fam": "vectps", "ans": "-26", "verdict": "dovedit", "family": "vectps", "right": "{'produs': Fraction(-26, 1), 'norma_u': 12.083045973594572, 'norma_v': 11.445523142259598}", "ok": true}
+{"q": "produs vectorial (-7, 4, 9) (9, 7, 1)", "fam": "vectpv", "ans": "[-59, 88, -85]", "verdict": "dovedit", "family": "vectpv", "right": "[Fraction(-59, 1), Fraction(88, 1), Fraction(-85, 1)]", "ok": true}
+{"q": "produs scalar (-1, -3, 1) (-2, -1, 3)", "fam": "vectps", "ans": "8", "verdict": "dovedit", "family": "vectps", "right": "{'produs': Fraction(8, 1), 'norma_u': 3.3166247903554, 'norma_v': 3.7416573867739413}", "ok": true}
+{"q": "produs vectorial (-1, -3, 1) (-2, -1, 3)", "fam": "vectpv", "ans": "[-8, 1, -5]", "verdict": "dovedit", "family": "vectpv", "right": "[Fraction(-8, 1), Fraction(1, 1), Fraction(-5, 1)]", "ok": true}
+{"q": "produs scalar (-5, 0, 5) (1, -7, -9)", "fam": "vectps", "ans": "-50", "verdict": "dovedit", "family": "vectps", "right": "{'produs': Fraction(-50, 1), 'norma_u': 7.0710678118654755, 'norma_v': 11.445523142259598}", "ok": true}
+{"q": "produs vectorial (-5, 0, 5) (1, -7, -9)", "fam": "vectpv", "ans": "[35, -40, 35]", "verdict": "dovedit", "family": "vectpv", "right": "[Fraction(35, 1), Fraction(-40, 1), Fraction(35, 1)]", "ok": true}
+{"q": "restul impartirii -6*x**3 + 27*x**2 - 17*x - 37 la x-(3)", "fam": "polydiv", "ans": "{'cat': '-6*x**2 + 9*x + 10', 'rest': '-7'}", "verdict": "dovedit", "family": "polydiv", "right": "{'cat': '-6*x**2 + 9*x + 10', 'rest': '-7'}", "ok": true}
+{"q": "restul impartirii -x**3 + 11*x**2 - 31*x + 7 la x-(4)", "fam": "polydiv", "ans": "{'cat': '-x**2 + 7*x - 3', 'rest': '-5'}", "verdict": "dovedit", "family": "polydiv", "right": "{'cat': '-x**2 + 7*x - 3', 'rest': '-5'}", "ok": true}
+{"q": "restul impartirii 2*x**3 - 4*x**2 - 5*x + 7 la x-(1)", "fam": "polydiv", "ans": "{'cat': '2*x**2 - 2*x - 7', 'rest': '0'}", "verdict": "dovedit", "family": "polydiv", "right": "{'cat': '2*x**2 - 2*x - 7', 'rest': '0'}", "ok": true}
+{"q": "restul impartirii 8*x**2 + 21*x + 20 la x-(-2)", "fam": "polydiv", "ans": "{'cat': '8*x + 5', 'rest': '10'}", "verdict": "dovedit", "family": "polydiv", "right": "{'cat': '8*x + 5', 'rest': '10'}", "ok": true}
+{"q": "restul impartirii 8*x**2 - 41*x + 30 la x-(4)", "fam": "polydiv", "ans": "{'cat': '8*x - 9', 'rest': '-6'}", "verdict": "dovedit", "family": "polydiv", "right": "{'cat': '8*x - 9', 'rest': '-6'}", "ok": true}
+{"q": "restul impartirii -6*x**3 - 18*x**2 - 13*x + 6 la x-(-2)", "fam": "polydiv", "ans": "{'cat': '-6*x**2 - 6*x - 1', 'rest': '8'}", "verdict": "dovedit", "family": "polydiv", "right": "{'cat': '-6*x**2 - 6*x - 1', 'rest': '8'}", "ok": true}
+{"q": "descompune in fractii simple 1/(x**2-1)", "fam": "fracp", "ans": "-1/(2*(x + 1)) + 1/(2*(x - 1))", "verdict": "dovedit", "family": "fracp", "right": "-1/(2*(x + 1)) + 1/(2*(x - 1))", "ok": true}
+{"q": "descompune in fractii simple (x+1)/(x**2+3*x)", "fam": "fracp", "ans": "2/(3*(x + 3)) + 1/(3*x)", "verdict": "dovedit", "family": "fracp", "right": "2/(3*(x + 3)) + 1/(3*x)", "ok": true}
+{"q": "descompune in fractii simple x/(x**2-4)", "fam": "fracp", "ans": "1/(2*(x + 2)) + 1/(2*(x - 2))", "verdict": "dovedit", "family": "fracp", "right": "1/(2*(x + 2)) + 1/(2*(x - 2))", "ok": true}
+{"q": "descompune in fractii simple 1/(x*(x+1))", "fam": "fracp", "ans": "-1/(x + 1) + 1/x", "verdict": "dovedit", "family": "fracp", "right": "-1/(x + 1) + 1/x", "ok": true}
+{"q": "combinari de 7 luate cate 3", "fam": "cnk", "ans": "35", "verdict": "dovedit", "family": "comb", "right": "35", "ok": true}
+{"q": "combinari de 9 luate cate 2", "fam": "cnk", "ans": "36", "verdict": "dovedit", "family": "comb", "right": "36", "ok": true}
+{"q": "combinari de 10 luate cate 2", "fam": "cnk", "ans": "45", "verdict": "dovedit", "family": "comb", "right": "45", "ok": true}
+{"q": "combinari de 15 luate cate 3", "fam": "cnk", "ans": "455", "verdict": "dovedit", "family": "comb", "right": "455", "ok": true}
+{"q": "combinari de 13 luate cate 4", "fam": "cnk", "ans": "715", "verdict": "dovedit", "family": "comb", "right": "715", "ok": true}
+{"q": "combinari de 9 luate cate 1", "fam": "cnk", "ans": "9", "verdict": "dovedit", "family": "comb", "right": "9", "ok": true}
