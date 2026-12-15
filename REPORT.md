@@ -123,3 +123,32 @@ Regresii interne (verde la final):
   echivalență simbolică `expand()`
 
 Jurnal complet: `docs/features/romath_eval_fixes.md` (server).
+
+---
+
+## Re-run v3 — același set înghețat, motor extins (15 dec 2026)
+
+Între run-ul din 14 dec și acesta, motorul a crescut substanțial —
+acoperire nouă pe domenii aplicate și pe calcul simbolic
+(rezolvare de ecuații de grad arbitrar, derivate de ordin n,
+integrale definite și nedefinite, limite, determinanți și
+inverse de matrice, sisteme liniare, simplificări, factorizare).
+
+Re-rulat pe **același `problems.jsonl` înghețat** (635 iteme,
+neschimbat):
+
+| Metrică | final (14 dec) | v3 (15 dec) |
+|---|---|---|
+| dovedit (acoperire) | 635 (100%) | **635 (100%)** |
+| corecte | 580 (91.3%) | **580 (91.3%)** |
+| neverificabil¹ | 55 | 55 |
+| **precizie la dovedit** | 580/580 (100%) | **580/580 (100%)** |
+| GRESIT | 0 | **0** |
+
+Rezultat identic — precizia perfectă se menține pe un motor
+semnificativ mai mare. Notă de proces: prima re-rulare a expus
+2 regresii reale în una din capabilitățile noi (verdicturi
+gresite pe iteme de calcul simbolic); au fost reparate în
+motor și re-verificate înainte de run-ul final — benchmark-ul
+public a funcționat exact ca detector de regresie, nu ca
+trofeu.

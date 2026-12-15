@@ -29,6 +29,15 @@ sau e trunchiat — referința nu există fizic.
 Regresii interne: `verify_battery` 665/665 ·
 `verify_epistemic` 33/33 · `property_battery` 200/200.
 
+### Re-run v3 (15 dec 2026)
+
+Aceleași cifre — 635 dovedit, 580 corecte, 55 neverificabile,
+**0 greșit** — re-obținute pe un motor extins (capabilități
+noi de calcul simbolic: ecuații, derivate, integrale, limite,
+matrice). Prima re-rulare a expus 2 regresii reale în
+capabilitățile noi, reparate în motor înainte de run-ul
+final. Detalii în `REPORT.md`.
+
 ## Conținut
 
 ```
